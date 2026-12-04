@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riordo: Cleaning Schedule &mdash; A gentle cleaning schedule. Do a little today, and let the rest wait without guilt.</title>
+<meta name="description" content="Riordo is a cleaning schedule for Android phones and tablets. Pick your rooms and Riordo fills in ready-made tasks. Each task comes due on its own rhythm, and Today shows only what is ready, with about how long it takes. There is no account. Your rooms, tasks and history are kept on your phone.">
+<meta name="theme-color" content="#2c8176">
+<link rel="canonical" href="https://logicgategames.app/riordo/">
+<meta property="og:title" content="Riordo: Cleaning Schedule">
+<meta property="og:description" content="A gentle cleaning schedule. Do a little today, and let the rest wait without guilt.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://logicgategames.app/riordo/">
+<meta property="og:image" content="https://logicgategames.app/icons/riordo.png">
+<link rel="icon" href="/icons/riordo.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f6f7f5;--card:#fff;--ink:#16201b;--muted:#59645e;--line:#e3e8e4;--brand:#2E6B52;--brand2:#1f4f3c;
+  --soft:#edf3ef;--shadow:0 1px 2px rgba(16,32,24,.05),0 8px 24px -12px rgba(16,32,24,.18);--r:18px}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1311;--card:#171c19;--ink:#e9eeeb;--muted:#9ba69f;--line:#27302b;--brand:#4fa382;--brand2:#2E6B52;
+    --soft:#18221d;--shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -14px rgba(0,0,0,.7)}
+}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:72px}
+body{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+img{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);
+  backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:1.08rem;
+  color:var(--ink);text-decoration:none}
+.dot{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#3d8a6a,#1f4f3c);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+.links{display:flex;gap:22px}
+.links a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:550}
+.links a:hover{color:var(--ink)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;letter-spacing:-.025em;line-height:1.2}
+.secsub{color:var(--muted);margin-top:6px}
+.count{display:inline-block;margin-left:10px;font-size:.8rem;font-weight:700;vertical-align:middle;
+  color:var(--brand);background:var(--soft);border-radius:99px;padding:3px 10px;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:6px;font-weight:650;font-size:.88rem;text-decoration:none;
+  border-radius:99px;padding:8px 15px;background:var(--a,var(--brand));color:#fff;transition:filter .15s}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--muted)}
+.badge{display:inline-block;line-height:0}
+.badge img{height:56px;width:auto}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.85rem}
+.foot{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:var(--muted)}
+.contact{margin:72px 0 56px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;
+  box-shadow:var(--shadow);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.contact h2{font-size:1.35rem;font-weight:800;letter-spacing:-.02em}
+.contact p{color:var(--muted);margin-top:4px;max-width:60ch}
+@media (max-width:560px){.links{gap:14px}.links a.hide{display:none}.contact{padding:24px}}
+
+.apphero{position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(900px 420px at 90% -20%,color-mix(in srgb,var(--a) 55%,#fff) 0,transparent 60%),
+             linear-gradient(135deg,var(--a),color-mix(in srgb,var(--a) 55%,#000))}
+.apphin{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:44px 24px 60px}
+.back{display:inline-flex;gap:6px;font-size:.88rem;color:#fff;opacity:.85;text-decoration:none;margin-bottom:26px}
+.back:hover{opacity:1;text-decoration:underline}
+.top{display:flex;gap:20px;align-items:center}
+.top img{width:96px;height:96px;border-radius:24px;flex:none;background:#fff;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+.apphero h1{font-size:clamp(1.8rem,3.8vw,2.7rem);font-weight:850;letter-spacing:-.03em;line-height:1.08}
+.apphero .tag{font-size:clamp(1.02rem,1.7vw,1.2rem);opacity:.92;margin-top:16px;max-width:46ch}
+.apphero .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font-size:.78rem;font-weight:650;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.16);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.heroshot{justify-self:center;line-height:0}
+.heroshot img{max-height:460px;width:auto;max-width:100%;border-radius:20px;
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.15);transform:rotate(2.5deg)}
+main{padding-top:8px}
+section.part{margin-top:64px}
+.intro p{font-size:1.08rem;max-width:68ch;color:var(--ink)}
+.intro p+p{margin-top:12px;color:var(--muted)}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;margin-top:22px}
+.shots img{height:440px;width:auto;border-radius:16px;scroll-snap-align:start;flex:none;
+  border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:24px}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.feature .n{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:.88rem;
+  color:var(--a);background:color-mix(in srgb,var(--a) 14%,transparent);margin-bottom:12px}
+.feature h3{font-size:1rem;font-weight:750;line-height:1.3;margin-bottom:6px}
+.feature p{font-size:.92rem;color:var(--muted)}
+.data{display:flex;gap:18px;align-items:flex-start;margin-top:22px;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+.data svg{flex:none;width:30px;height:30px;color:var(--a)}
+.data p{max-width:75ch}
+.faq{margin-top:22px;display:grid;gap:10px;max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+details[open]{border-color:color-mix(in srgb,var(--a) 40%,var(--line))}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--a);font-weight:800;font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:10px;color:var(--muted)}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:22px}
+.mini{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:12px;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+.mini:hover{transform:translateY(-2px);border-color:var(--muted)}
+.mini img{width:46px;height:46px;border-radius:12px;flex:none;background:var(--line)}
+.mini span{min-width:0}
+.mini b{display:block;font-size:.93rem;font-weight:700;line-height:1.3}
+.mini small{font-size:.8rem;color:var(--muted);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;
+  -webkit-box-orient:vertical;overflow:hidden}
+.all{margin-top:14px;font-size:.92rem;font-weight:600}
+@media (max-width:880px){.apphin{grid-template-columns:1fr}.heroshot img{max-height:360px;transform:none}
+  .shots img{height:360px}}
+@media (max-width:480px){.top img{width:72px;height:72px;border-radius:18px}.shots img{height:300px}}
+</style>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Riordo: Cleaning Schedule",
+  "description": "A gentle cleaning schedule. Do a little today, and let the rest wait without guilt.",
+  "url": "https://logicgategames.app/riordo/",
+  "image": "https://logicgategames.app/icons/riordo.png",
+  "operatingSystem": "Android 8.0 or later",
+  "applicationCategory": "LifestyleApplication",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.logicgategames.riordo",
+  "featureList": [
+   "Today, in small steps",
+   "Rooms with ready-made tasks",
+   "A rhythm for every task",
+   "Checklists, Focus, skip and pause",
+   "Next 7 days, History and Stats",
+   "Gentle reminders and Vacation",
+   "Homes, widgets and colors",
+   "Backups your way"
+  ],
+  "publisher": {
+   "@type": "Organization",
+   "name": "LogicGateGames LLC",
+   "url": "https://logicgategames.app"
+  },
+  "screenshot": [
+   "https://logicgategames.app/shots/riordo/1.webp",
+   "https://logicgategames.app/shots/riordo/2.webp",
+   "https://logicgategames.app/shots/riordo/3.webp",
+   "https://logicgategames.app/shots/riordo/4.webp"
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Do I need an account to use Riordo, and where is my schedule kept?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No account and no sign-in. Your rooms, tasks and history are kept on your phone, and Riordo has no server for them. Copies leave the phone only through a backup file you save, a backup folder you pick, Google Drive backup if you turn it on, and Android's own device backup."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What happens if I miss a few days of cleaning?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Nothing piles up. A task that has waited simply says Ready when you are. A task on set days that you missed comes due once, not once for every missed day. Days on Vacation do not count at all, and when you are back what waited is spread over the next few days."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How does the Google Drive backup work? Can Riordo see my other files?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "If you turn it on, Riordo keeps one backup file in your own Drive and updates it once a week, or when you tap Back up now. It asks Google for the narrowest Drive permission, so it can see only files it creates. If you turn it off, the file stays in your Drive until you delete it."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How do I move Riordo to a new phone?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Save a backup file, or use the weekly folder backup or Google Drive backup. On the new phone, tap Restore a backup on the first screen, or restore from Settings. Restoring replaces the rooms, tasks and history on that phone. Android's own device backup may also bring your home and settings across."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What happens to my schedule if I uninstall Riordo?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Uninstalling removes everything Riordo stores on your phone. Backup files you saved and the Google Drive backup file stay where they are. If you have no backup and Android's device backup did not save a copy, your rooms, tasks and history are gone."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can I share my cleaning schedule with my partner or family?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. Riordo does not keep a shared list between phones. Each phone has its own schedule. Restoring a backup on another phone makes a separate copy, not a list that stays in step."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Will Riordo remind me every day?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Only if you turn the daily reminder on. It comes once a day at the time and on the days you choose, and not on days when nothing is due or while you are on Vacation. Phones that save battery can deliver it a few minutes late."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does Riordo work on tablets?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Phones use portrait. Tablets and open foldables can rotate. On a wide screen the tabs move to a side rail and Rooms shows the room list beside the chosen room's tasks."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body style="--a:#2c8176">
+<nav class="nav"><div class="wrap navin">
+  <a class="brand" href="/"><span class="dot"></span>LogicGateGames</a>
+  <div class="links"><a href="/#apps">Apps</a><a href="/#games">Games</a><a class="hide" href="#contact">Contact</a></div>
+</div></nav>
+<header class="apphero"><div class="wrap apphin">
+  <div>
+    <a class="back" href="/">&larr; All LogicGateGames apps</a>
+    <div class="top">
+      <img src="/icons/riordo.png" alt="Riordo: Cleaning Schedule icon" width="96" height="96">
+      <h1>Riordo: Cleaning Schedule</h1>
+    </div>
+    <p class="tag">A gentle cleaning schedule. Do a little today, and let the rest wait without guilt.</p>
+    <div class="cta"><a class="badge" href="https://play.google.com/store/apps/details?id=com.logicgategames.riordo"><img src="/assets/google-play-badge.png"
+       alt="Get Riordo: Cleaning Schedule on Google Play" width="144" height="56"></a></div>
+    <div class="chips"><span class="chip">Android 8.0 or later</span><span class="chip">Phones and tablets</span></div>
+  </div>
+  <div class="heroshot"><img src="/shots/riordo/1.webp" alt="Riordo: Cleaning Schedule screenshot"></div>
+</div></header>
+<main class="wrap">
+  <section class="part intro">
+    <p>Riordo is a cleaning schedule for Android phones and tablets. Pick your rooms and Riordo fills in ready-made tasks. Each task comes due on its own rhythm, and Today shows only what is ready, with about how long it takes.</p>
+    <p>There is no account. Your rooms, tasks and history are kept on your phone. Copies go elsewhere only through backups: the ones you set up, and Android&#x27;s own device backup if it is on for your phone.</p>
+  </section>
+  <section class="part">
+    <h2 class="sec">Screenshots</h2>
+    <div class="shots">
+      <img src="/shots/riordo/1.webp" alt="Riordo: Cleaning Schedule screenshot 1" width="562" height="1000" loading="lazy">
+      <img src="/shots/riordo/2.webp" alt="Riordo: Cleaning Schedule screenshot 2" width="562" height="1000" loading="lazy">
+      <img src="/shots/riordo/3.webp" alt="Riordo: Cleaning Schedule screenshot 3" width="562" height="1000" loading="lazy">
+      <img src="/shots/riordo/4.webp" alt="Riordo: Cleaning Schedule screenshot 4" width="562" height="1000" loading="lazy">
+    </div>
+  </section>
+  <section class="part">
+    <h2 class="sec">What it does</h2>
+    <div class="features">
+      <div class="feature"><div class="n">1</div><h3>Today, in small steps</h3><p>Today lists what is ready, room by room, and about how long it all takes. One tap marks a task done, with Undo right there. Short on time? 15 minutes picks ready tasks that fit and shows them one at a time, with a silent timer if you want one.</p></div>
+      <div class="feature"><div class="n">2</div><h3>Rooms with ready-made tasks</h3><p>Pick rooms such as the kitchen, bathroom, bedroom, laundry, garage or yard, and each comes with ready-made tasks. Name your own rooms and tasks too. Say how each room is right now, so day one is not a wall of chores.</p></div>
+      <div class="feature"><div class="n">3</div><h3>A rhythm for every task</h3><p>Every few days from the last time you did it, on set days of the week, on a day of the month, once by a date, or anytime with no due date. A task can run only in some months, for gutters, AC filters or the garden.</p></div>
+      <div class="feature"><div class="n">4</div><h3>Checklists, Focus, skip and pause</h3><p>Add a checklist of steps inside a task and tick them off as you go. Pin a few tasks to the top of Today. Pause a task, skip it this time, put it on Today now, or tell Riordo the day you really did it.</p></div>
+      <div class="feature"><div class="n">5</div><h3>Next 7 days, History and Stats</h3><p>See what comes due each day of the next week, with the minutes for each day. History keeps everything you did, newest first. Stats show what you got done each week, home by home and room by room, and the time you spent.</p></div>
+      <div class="feature"><div class="n">6</div><h3>Gentle reminders and Vacation</h3><p>One daily reminder at the time and on the days you choose, and nothing on days when nothing is due. Set a reminder for a single task too. Vacation pauses the whole home, and when you are back what waited is spread over the next few days.</p></div>
+      <div class="feature"><div class="n">7</div><h3>Homes, widgets and colors</h3><p>Keep more than one home, such as a vacation home or a parent&#x27;s house, each with its own rooms. Home screen widgets show today&#x27;s tasks with a tap to mark one done, how many things are due, and every room&#x27;s bar. Choose a color theme, in light and dark.</p></div>
+      <div class="feature"><div class="n">8</div><h3>Backups your way</h3><p>Save a backup file any time and restore it on a new phone. Turn on weekly automatic backups to a folder you pick, or Google Drive backup to your own Drive, where Riordo can see only the files it creates.</p></div>
+    </div>
+  </section>
+
+  <section class="part">
+    <h2 class="sec">Where your data lives</h2>
+    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Your homes, rooms, tasks, checklists, history, vacation dates and settings are kept in the app&#x27;s storage on your phone. There is no account and no sign-in, and Riordo runs no server for your schedule. Stats are worked out on the phone, reminders are scheduled and shown by the phone, and the app has no analytics. A copy of your home leaves the phone only in these ways. A backup file you save goes where you put it. Weekly automatic backups go to the folder you pick; if that folder syncs to a cloud service, that service gets the copy. Google Drive backup, if you turn it on, keeps one backup file in your own Drive. It uses Google&#x27;s narrowest Drive permission, so Riordo can see only the files it creates there, and the file is stored by Google, never sent to LogicGateGames. Android&#x27;s own device backup is on for Riordo, so if device backup is on for your phone, Google may save your home and settings to your Google account and restore them on a new phone. Apart from that, the app uses the internet only to talk to Google Play and to send an automatic crash report from Firebase Crashlytics if it crashes. A crash report holds technical details of the error and the device, never your rooms or tasks. Everything stored on the phone is removed when you uninstall the app. Backup files and the Drive file stay until you delete them.</p></div>
+  </section>
+
+  <section class="part">
+    <h2 class="sec">Questions</h2>
+    <div class="faq">
+      <details><summary>Do I need an account to use Riordo, and where is my schedule kept?</summary><p>No account and no sign-in. Your rooms, tasks and history are kept on your phone, and Riordo has no server for them. Copies leave the phone only through a backup file you save, a backup folder you pick, Google Drive backup if you turn it on, and Android&#x27;s own device backup.</p></details>
+      <details><summary>What happens if I miss a few days of cleaning?</summary><p>Nothing piles up. A task that has waited simply says Ready when you are. A task on set days that you missed comes due once, not once for every missed day. Days on Vacation do not count at all, and when you are back what waited is spread over the next few days.</p></details>
+      <details><summary>How does the Google Drive backup work? Can Riordo see my other files?</summary><p>If you turn it on, Riordo keeps one backup file in your own Drive and updates it once a week, or when you tap Back up now. It asks Google for the narrowest Drive permission, so it can see only files it creates. If you turn it off, the file stays in your Drive until you delete it.</p></details>
+      <details><summary>How do I move Riordo to a new phone?</summary><p>Save a backup file, or use the weekly folder backup or Google Drive backup. On the new phone, tap Restore a backup on the first screen, or restore from Settings. Restoring replaces the rooms, tasks and history on that phone. Android&#x27;s own device backup may also bring your home and settings across.</p></details>
+      <details><summary>What happens to my schedule if I uninstall Riordo?</summary><p>Uninstalling removes everything Riordo stores on your phone. Backup files you saved and the Google Drive backup file stay where they are. If you have no backup and Android&#x27;s device backup did not save a copy, your rooms, tasks and history are gone.</p></details>
+      <details><summary>Can I share my cleaning schedule with my partner or family?</summary><p>No. Riordo does not keep a shared list between phones. Each phone has its own schedule. Restoring a backup on another phone makes a separate copy, not a list that stays in step.</p></details>
+      <details><summary>Will Riordo remind me every day?</summary><p>Only if you turn the daily reminder on. It comes once a day at the time and on the days you choose, and not on days when nothing is due or while you are on Vacation. Phones that save battery can deliver it a few minutes late.</p></details>
+      <details><summary>Does Riordo work on tablets?</summary><p>Yes. Phones use portrait. Tablets and open foldables can rotate. On a wide screen the tabs move to a side rail and Rooms shows the room list beside the chosen room&#x27;s tasks.</p></details>
+    </div>
+  </section>
+
+  <section class="part">
+    <h2 class="sec">More from LogicGateGames</h2>
+    <div class="more">
+    <a class="mini" href="/fotolok/"><img src="/icons/fotolok.png" alt="" width="46" height="46" loading="lazy"><span><b>Fotolok</b><small>A photo vault that opens from behind a working calculator.</small></span></a>
+    <a class="mini" href="/quinotes/"><img src="/icons/quinotes.png" alt="" width="46" height="46" loading="lazy"><span><b>QuiNotes</b><small>Notes and checklists, with search that reads the text inside your images.</small></span></a>
+    <a class="mini" href="/theca/"><img src="/icons/theca.png" alt="" width="46" height="46" loading="lazy"><span><b>Theca</b><small>A file manager, a cleaner and an encrypted vault in one app.</small></span></a>
+    <a class="mini" href="/diurna/"><img src="/icons/diurna.png" alt="" width="46" height="46" loading="lazy"><span><b>Diurna</b><small>A planner and journal you can restyle to suit how you think.</small></span></a>
+    <a class="mini" href="/permitto/"><img src="/icons/permitto.png" alt="" width="46" height="46" loading="lazy"><span><b>Permitto</b><small>Practice for the US learner&#x27;s permit test, for all 50 states and DC, in English and Spanish.</small></span></a>
+    <a class="mini" href="/wakem/"><img src="/icons/wakem.png" alt="" width="46" height="46" loading="lazy"><span><b>WAKEM</b><small>An alarm that stays on until you finish the task you set it.</small></span></a>
+    </div>
+    <p class="all"><a href="/">See all 27 apps and games &rarr;</a></p>
+  </section>
+
+  <div class="contact" id="contact">
+    <div><h2>Questions or ideas?</h2>
+      <p><a href="/riordo/privacy/">Privacy policy</a> &middot; <a href="/riordo/terms/">Terms</a>. Questions, bugs and feature requests go to <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a> &mdash; it is read by the person who wrote the app.</p></div>
+    <a class="btn" href="mailto:logicgategames@gmail.com">Email us</a>
+  </div>
+</main>
+<footer><div class="wrap foot">
+  <span>&copy; 2026 LogicGateGames LLC</span>
+  <span><a href="https://play.google.com/store/apps/developer?id=LogicGateGames+LLC">LogicGateGames on Google Play</a> &middot; <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a></span>
+</div></footer>
+</body>
+</html>

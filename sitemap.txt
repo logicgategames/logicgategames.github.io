@@ -17,6 +17,7 @@ https://logicgategames.app/permitto/
 https://logicgategames.app/pixport/
 https://logicgategames.app/puzzle-vault/
 https://logicgategames.app/quinotes/
+https://logicgategames.app/riordo/
 https://logicgategames.app/savelinks/
 https://logicgategames.app/scrivox/
 https://logicgategames.app/setlisto/
@@ -67,6 +68,8 @@ https://logicgategames.app/parvulo/privacy/
 https://logicgategames.app/parvulo/terms/
 https://logicgategames.app/snoreto/privacy/
 https://logicgategames.app/snoreto/terms/
+https://logicgategames.app/riordo/privacy/
+https://logicgategames.app/riordo/terms/
 https://logicgategames.app/differencia/privacy/
 https://logicgategames.app/differencia/terms/
 https://logicgategames.app/neon-crosser/privacy/
@@ -77,5 +80,3 @@ https://logicgategames.app/opmatch/privacy/
 https://logicgategames.app/opmatch/terms/
 https://logicgategames.app/puzzle-vault/privacy/
 https://logicgategames.app/puzzle-vault/terms/
-https://logicgategames.app/riordo/privacy/
-https://logicgategames.app/riordo/terms/
