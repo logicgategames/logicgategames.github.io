@@ -5,81 +5,114 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Parvulo: Baby Book &amp; Album &mdash; A baby book and photo album: milestones, growth and keepsakes. No account.</title>
 <meta name="description" content="Parvulo is a baby book and photo album for Android. Add the photos and videos you already have and it puts them in order by month, with your child&#x27;s age beside each one. It covers the whole first chapter, from the bump to the first day of school. There is no account to make and no server of ours,">
-<meta name="theme-color" content="#2E6B52">
-<link rel="canonical" href="https://logicgategames.github.io/parvulo/">
+<meta name="theme-color" content="#b95544">
+<link rel="canonical" href="https://logicgategames.app/parvulo/">
 <meta property="og:title" content="Parvulo: Baby Book &amp; Album">
 <meta property="og:description" content="A baby book and photo album: milestones, growth and keepsakes. No account.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://logicgategames.github.io/parvulo/">
-<meta property="og:image" content="https://logicgategames.github.io/icons/parvulo.png">
+<meta property="og:url" content="https://logicgategames.app/parvulo/">
+<meta property="og:image" content="https://logicgategames.app/icons/parvulo.png">
 <link rel="icon" href="/icons/parvulo.png">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#f7f8f7;--card:#fff;--ink:#1d2320;--muted:#5c6660;--line:#e4e8e5;--brand:#2E6B52;--brandink:#fff}
+:root{--bg:#f6f7f5;--card:#fff;--ink:#16201b;--muted:#59645e;--line:#e3e8e4;--brand:#2E6B52;--brand2:#1f4f3c;
+  --soft:#edf3ef;--shadow:0 1px 2px rgba(16,32,24,.05),0 8px 24px -12px rgba(16,32,24,.18);--r:18px}
 @media (prefers-color-scheme:dark){
-  :root{--bg:#12150f;--card:#1a1e19;--ink:#e8ece9;--muted:#9aa49e;--line:#2b312c;--brand:#3d8a6a;--brandink:#fff}
+  :root{--bg:#0f1311;--card:#171c19;--ink:#e9eeeb;--muted:#9ba69f;--line:#27302b;--brand:#4fa382;--brand2:#2E6B52;
+    --soft:#18221d;--shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -14px rgba(0,0,0,.7)}
 }
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-     background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
-header{background:var(--brand);color:var(--brandink);padding:44px 24px 40px}
-.wrap{max-width:860px;margin:0 auto}
-header h1{font-size:1.75rem;font-weight:700;letter-spacing:-.01em}
-header p{font-size:.98rem;opacity:.9;margin-top:6px}
-.badge{display:inline-block;margin-top:18px;line-height:0}
-.badge img{width:180px;height:auto}
-main{max-width:860px;margin:0 auto;padding:30px 24px 56px}
-.intro{font-size:1rem;color:var(--muted);max-width:60ch}
-h2{font-size:.82rem;font-weight:700;color:var(--muted);text-transform:uppercase;
-   letter-spacing:.09em;margin:38px 0 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;
-      display:flex;gap:14px;align-items:flex-start}
-.card img{width:56px;height:56px;border-radius:13px;flex:none;background:var(--line)}
-.card h3{font-size:.98rem;font-weight:650;line-height:1.3}
-.card h3 a{color:inherit;text-decoration:none}
-.card h3 a:hover{color:var(--brand);text-decoration:underline}
-.pic{flex:none;line-height:0}
-.card p{font-size:.88rem;color:var(--muted);margin:5px 0 9px}
-.body{min-width:0}
-.get{display:inline-block;font-size:.85rem;font-weight:600;color:var(--brand);text-decoration:none}
-.get:hover{text-decoration:underline}
-.legal{margin-top:7px;font-size:.76rem;color:var(--muted)}
-.legal a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
-.legal a:hover{color:var(--brand)}
-.contact{margin-top:38px;padding-top:22px;border-top:1px solid var(--line);
-         font-size:.95rem;color:var(--muted)}
-.contact a{color:var(--brand)}
-footer{text-align:center;padding:26px 24px 44px;font-size:.78rem;color:var(--muted)}
-@media (max-width:420px){.grid{grid-template-columns:1fr}}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:72px}
+body{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+img{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);
+  backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:1.08rem;
+  color:var(--ink);text-decoration:none}
+.dot{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#3d8a6a,#1f4f3c);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+.links{display:flex;gap:22px}
+.links a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:550}
+.links a:hover{color:var(--ink)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;letter-spacing:-.025em;line-height:1.2}
+.secsub{color:var(--muted);margin-top:6px}
+.count{display:inline-block;margin-left:10px;font-size:.8rem;font-weight:700;vertical-align:middle;
+  color:var(--brand);background:var(--soft);border-radius:99px;padding:3px 10px;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:6px;font-weight:650;font-size:.88rem;text-decoration:none;
+  border-radius:99px;padding:8px 15px;background:var(--a,var(--brand));color:#fff;transition:filter .15s}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--muted)}
+.badge{display:inline-block;line-height:0}
+.badge img{height:56px;width:auto}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.85rem}
+.foot{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:var(--muted)}
+.contact{margin:72px 0 56px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;
+  box-shadow:var(--shadow);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.contact h2{font-size:1.35rem;font-weight:800;letter-spacing:-.02em}
+.contact p{color:var(--muted);margin-top:4px;max-width:60ch}
+@media (max-width:560px){.links{gap:14px}.links a.hide{display:none}.contact{padding:24px}}
 
-header .top{display:flex;gap:18px;align-items:center}
-header .top img{width:72px;height:72px;border-radius:16px;flex:none;background:#fff}
-.back{display:inline-block;margin-bottom:18px;font-size:.85rem;color:var(--brandink);opacity:.85;text-decoration:none}
+.apphero{position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(900px 420px at 90% -20%,color-mix(in srgb,var(--a) 55%,#fff) 0,transparent 60%),
+             linear-gradient(135deg,var(--a),color-mix(in srgb,var(--a) 55%,#000))}
+.apphin{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:44px 24px 60px}
+.back{display:inline-flex;gap:6px;font-size:.88rem;color:#fff;opacity:.85;text-decoration:none;margin-bottom:26px}
 .back:hover{opacity:1;text-decoration:underline}
-main p{max-width:68ch}
-main p+p{margin-top:12px}
-.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.feature{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.feature h3{font-size:.98rem;font-weight:650;line-height:1.3;margin-bottom:5px}
-.feature p{font-size:.9rem;color:var(--muted)}
-.data{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
-      border-radius:10px;padding:16px 18px}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
-summary{font-weight:650;cursor:pointer}
-details p{margin-top:8px;color:var(--muted)}
-.req{color:var(--muted);font-size:.95rem}
-.req li{margin-left:20px}
-.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
-.mini{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);
-      border-radius:12px;padding:12px;color:inherit;text-decoration:none}
-.mini:hover{border-color:var(--brand)}
-.mini img{width:44px;height:44px;border-radius:10px;flex:none;background:var(--line)}
+.top{display:flex;gap:20px;align-items:center}
+.top img{width:96px;height:96px;border-radius:24px;flex:none;background:#fff;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+.apphero h1{font-size:clamp(1.8rem,3.8vw,2.7rem);font-weight:850;letter-spacing:-.03em;line-height:1.08}
+.apphero .tag{font-size:clamp(1.02rem,1.7vw,1.2rem);opacity:.92;margin-top:16px;max-width:46ch}
+.apphero .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font-size:.78rem;font-weight:650;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.16);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.heroshot{justify-self:center;line-height:0}
+.heroshot img{max-height:460px;width:auto;max-width:100%;border-radius:20px;
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.15);transform:rotate(2.5deg)}
+main{padding-top:8px}
+section.part{margin-top:64px}
+.intro p{font-size:1.08rem;max-width:68ch;color:var(--ink)}
+.intro p+p{margin-top:12px;color:var(--muted)}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;margin-top:22px}
+.shots img{height:440px;width:auto;border-radius:16px;scroll-snap-align:start;flex:none;
+  border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:24px}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.feature .n{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:.88rem;
+  color:var(--a);background:color-mix(in srgb,var(--a) 14%,transparent);margin-bottom:12px}
+.feature h3{font-size:1rem;font-weight:750;line-height:1.3;margin-bottom:6px}
+.feature p{font-size:.92rem;color:var(--muted)}
+.data{display:flex;gap:18px;align-items:flex-start;margin-top:22px;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+.data svg{flex:none;width:30px;height:30px;color:var(--a)}
+.data p{max-width:75ch}
+.faq{margin-top:22px;display:grid;gap:10px;max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+details[open]{border-color:color-mix(in srgb,var(--a) 40%,var(--line))}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--a);font-weight:800;font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:10px;color:var(--muted)}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:22px}
+.mini{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:12px;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+.mini:hover{transform:translateY(-2px);border-color:var(--muted)}
+.mini img{width:46px;height:46px;border-radius:12px;flex:none;background:var(--line)}
 .mini span{min-width:0}
-.mini b{display:block;font-size:.92rem;font-weight:650;line-height:1.3}
-.mini small{font-size:.8rem;color:var(--muted);line-height:1.4;display:-webkit-box;
-            -webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.all{margin-top:12px;font-size:.9rem}
-.all a{color:var(--brand)}
+.mini b{display:block;font-size:.93rem;font-weight:700;line-height:1.3}
+.mini small{font-size:.8rem;color:var(--muted);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;
+  -webkit-box-orient:vertical;overflow:hidden}
+.all{margin-top:14px;font-size:.92rem;font-weight:600}
+@media (max-width:880px){.apphin{grid-template-columns:1fr}.heroshot img{max-height:360px;transform:none}
+  .shots img{height:360px}}
+@media (max-width:480px){.top img{width:72px;height:72px;border-radius:18px}.shots img{height:300px}}
 </style>
 <script type="application/ld+json">
 [
@@ -88,8 +121,8 @@ details p{margin-top:8px;color:var(--muted)}
   "@type": "SoftwareApplication",
   "name": "Parvulo: Baby Book & Album",
   "description": "A baby book and photo album: milestones, growth and keepsakes. No account.",
-  "url": "https://logicgategames.github.io/parvulo/",
-  "image": "https://logicgategames.github.io/icons/parvulo.png",
+  "url": "https://logicgategames.app/parvulo/",
+  "image": "https://logicgategames.app/icons/parvulo.png",
   "operatingSystem": "Android 8.0 or later",
   "applicationCategory": "LifestyleApplication",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.logicgategames.parvulo",
@@ -106,8 +139,14 @@ details p{margin-top:8px;color:var(--muted)}
   "publisher": {
    "@type": "Organization",
    "name": "LogicGateGames LLC",
-   "url": "https://logicgategames.github.io"
-  }
+   "url": "https://logicgategames.app"
+  },
+  "screenshot": [
+   "https://logicgategames.app/shots/parvulo/1.webp",
+   "https://logicgategames.app/shots/parvulo/2.webp",
+   "https://logicgategames.app/shots/parvulo/3.webp",
+   "https://logicgategames.app/shots/parvulo/4.webp"
+  ]
  },
  {
   "@context": "https://schema.org",
@@ -182,68 +221,94 @@ details p{margin-top:8px;color:var(--muted)}
 ]
 </script>
 </head>
-<body>
-<header><div class="wrap">
-  <a class="back" href="/">&larr; All LogicGateGames apps</a>
-  <div class="top">
-    <img src="/icons/parvulo.png" alt="Parvulo: Baby Book &amp; Album icon" width="72" height="72">
-    <div><h1>Parvulo: Baby Book &amp; Album</h1><p>A baby book and photo album: milestones, growth and keepsakes. No account.</p></div>
+<body style="--a:#b95544">
+<nav class="nav"><div class="wrap navin">
+  <a class="brand" href="/"><span class="dot"></span>LogicGateGames</a>
+  <div class="links"><a href="/#apps">Apps</a><a href="/#games">Games</a><a class="hide" href="#contact">Contact</a></div>
+</div></nav>
+<header class="apphero"><div class="wrap apphin">
+  <div>
+    <a class="back" href="/">&larr; All LogicGateGames apps</a>
+    <div class="top">
+      <img src="/icons/parvulo.png" alt="Parvulo: Baby Book &amp; Album icon" width="96" height="96">
+      <h1>Parvulo: Baby Book &amp; Album</h1>
+    </div>
+    <p class="tag">A baby book and photo album: milestones, growth and keepsakes. No account.</p>
+    <div class="cta"><a class="badge" href="https://play.google.com/store/apps/details?id=com.logicgategames.parvulo"><img src="/assets/google-play-badge.png"
+       alt="Get Parvulo: Baby Book &amp; Album on Google Play" width="144" height="56"></a></div>
+    <div class="chips"><span class="chip">Android 8.0 or later</span><span class="chip">Phones and tablets</span></div>
   </div>
-  <a class="badge" href="https://play.google.com/store/apps/details?id=com.logicgategames.parvulo"><img src="/assets/google-play-badge.png"
-     alt="Get Parvulo: Baby Book &amp; Album on Google Play" width="180" height="70"></a>
+  <div class="heroshot"><img src="/shots/parvulo/1.webp" alt="Parvulo: Baby Book &amp; Album screenshot"></div>
 </div></header>
-<main>
-  <p>Parvulo is a baby book and photo album for Android. Add the photos and videos you already have and it puts them in order by month, with your child&#x27;s age beside each one. It covers the whole first chapter, from the bump to the first day of school.</p>
-  <p>There is no account to make and no server of ours, so your book stays on your phone. If you want family to see it, you can keep a copy in your own Google Drive and share that folder. It works on phones and tablets.</p>
+<main class="wrap">
+  <section class="part intro">
+    <p>Parvulo is a baby book and photo album for Android. Add the photos and videos you already have and it puts them in order by month, with your child&#x27;s age beside each one. It covers the whole first chapter, from the bump to the first day of school.</p>
+    <p>There is no account to make and no server of ours, so your book stays on your phone. If you want family to see it, you can keep a copy in your own Google Drive and share that folder. It works on phones and tablets.</p>
+  </section>
+  <section class="part">
+    <h2 class="sec">Screenshots</h2>
+    <div class="shots">
+      <img src="/shots/parvulo/1.webp" alt="Parvulo: Baby Book &amp; Album screenshot 1" width="562" height="1000" loading="lazy">
+      <img src="/shots/parvulo/2.webp" alt="Parvulo: Baby Book &amp; Album screenshot 2" width="562" height="1000" loading="lazy">
+      <img src="/shots/parvulo/3.webp" alt="Parvulo: Baby Book &amp; Album screenshot 3" width="562" height="1000" loading="lazy">
+      <img src="/shots/parvulo/4.webp" alt="Parvulo: Baby Book &amp; Album screenshot 4" width="562" height="1000" loading="lazy">
+    </div>
+  </section>
+  <section class="part">
+    <h2 class="sec">What it does</h2>
+    <div class="features">
+      <div class="feature"><div class="n">1</div><h3>A timeline for every month</h3><p>Photos, videos and notes sit in order with your child&#x27;s age beside each one. Search captions and notes, filter by photos, videos, notes, milestones or favorites, and look back on this day in earlier years. One book can hold several children, and twins can be set up together.</p></div>
+      <div class="feature"><div class="n">2</div><h3>Pregnancy diary</h3><p>Keep weekly bump photos, scans and notes before the birth. When the baby arrives, tap Baby is born and everything you kept moves into the timeline.</p></div>
+      <div class="feature"><div class="n">3</div><h3>Milestones and growth charts</h3><p>Tick off a long list of firsts with a date, a note and photos, or add your own. Record weight, length and head size on charts with CDC reference curves, in metric or imperial. The charts are for your records, not medical advice.</p></div>
+      <div class="feature"><div class="n">4</div><h3>Art Studio keepsakes</h3><p>Dress up one photo as an age card, a first, a pregnancy week, a holiday card or an announcement. Names, ages and dates are filled in from your book, and you can change every word. Backdrops lift your baby out of a photo and place them on a painted scene. Your original photo is never changed.</p></div>
+      <div class="feature"><div class="n">5</div><h3>Printable PDF book</h3><p>Turn one child&#x27;s book into a PDF with a cover, a page for each month and a page for each milestone. Choose A4 or Letter, and include every photo or only the ones you gave a heart.</p></div>
+      <div class="feature"><div class="n">6</div><h3>Share through your own Google Drive</h3><p>Connect your Google account and Parvulo keeps a copy of your memories in a folder in your Drive. Share the folder with relatives by email. They open it in Drive and do not need Parvulo.</p></div>
+      <div class="feature"><div class="n">7</div><h3>One-file backup and restore</h3><p>Save your whole book as a single ZIP file, with your photos and videos exactly as they were. Restore it on any phone, either added to the book already there or in place of it.</p></div>
+      <div class="feature"><div class="n">8</div><h3>App lock</h3><p>Ask for a PIN or your fingerprint when Parvulo opens. While the lock is on, screenshots and the recent-apps preview are blocked.</p></div>
+    </div>
+  </section>
 
-  <h2>What it does</h2>
-  <div class="features">
-    <div class="feature"><h3>A timeline for every month</h3><p>Photos, videos and notes sit in order with your child&#x27;s age beside each one. Search captions and notes, filter by photos, videos, notes, milestones or favorites, and look back on this day in earlier years. One book can hold several children, and twins can be set up together.</p></div>
-    <div class="feature"><h3>Pregnancy diary</h3><p>Keep weekly bump photos, scans and notes before the birth. When the baby arrives, tap Baby is born and everything you kept moves into the timeline.</p></div>
-    <div class="feature"><h3>Milestones and growth charts</h3><p>Tick off a long list of firsts with a date, a note and photos, or add your own. Record weight, length and head size on charts with CDC reference curves, in metric or imperial. The charts are for your records, not medical advice.</p></div>
-    <div class="feature"><h3>Art Studio keepsakes</h3><p>Dress up one photo as an age card, a first, a pregnancy week, a holiday card or an announcement. Names, ages and dates are filled in from your book, and you can change every word. Backdrops lift your baby out of a photo and place them on a painted scene. Your original photo is never changed.</p></div>
-    <div class="feature"><h3>Printable PDF book</h3><p>Turn one child&#x27;s book into a PDF with a cover, a page for each month and a page for each milestone. Choose A4 or Letter, and include every photo or only the ones you gave a heart.</p></div>
-    <div class="feature"><h3>Share through your own Google Drive</h3><p>Connect your Google account and Parvulo keeps a copy of your memories in a folder in your Drive. Share the folder with relatives by email. They open it in Drive and do not need Parvulo.</p></div>
-    <div class="feature"><h3>One-file backup and restore</h3><p>Save your whole book as a single ZIP file, with your photos and videos exactly as they were. Restore it on any phone, either added to the book already there or in place of it.</p></div>
-    <div class="feature"><h3>App lock</h3><p>Ask for a PIN or your fingerprint when Parvulo opens. While the lock is on, screenshots and the recent-apps preview are blocked.</p></div>
-  </div>
+  <section class="part">
+    <h2 class="sec">Where your data lives</h2>
+    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Everything in your book lives in the app&#x27;s private storage on your phone: your children&#x27;s names and dates, notes, milestones, growth entries, and copies of the photos and videos you add. Your originals stay where they were. There is no Parvulo account and we run no server for your book, so we never receive it. You pick photos with Android&#x27;s photo picker, and Parvulo does not ask to see your whole gallery. Your book leaves the phone only when you ask: when you save a ZIP file or a PDF, share a picture, or turn on Google Drive sharing. Drive sharing uses your own Google account and the narrowest access Google offers, so Parvulo can see only the folder and files it creates. Android&#x27;s automatic device backup is turned off for the app. The app also uses Google services, including crash reports through Firebase Crashlytics, which hold technical error details and never anything from your book. Google Play services downloads the on-device tool that Backdrops uses the first time it is needed. The privacy policy lists them all.</p></div>
+  </section>
 
-  <h2>Where your data lives</h2>
-  <p class="data">Everything in your book lives in the app&#x27;s private storage on your phone: your children&#x27;s names and dates, notes, milestones, growth entries, and copies of the photos and videos you add. Your originals stay where they were. There is no Parvulo account and we run no server for your book, so we never receive it. You pick photos with Android&#x27;s photo picker, and Parvulo does not ask to see your whole gallery. Your book leaves the phone only when you ask: when you save a ZIP file or a PDF, share a picture, or turn on Google Drive sharing. Drive sharing uses your own Google account and the narrowest access Google offers, so Parvulo can see only the folder and files it creates. Android&#x27;s automatic device backup is turned off for the app. The app also uses Google services, including crash reports through Firebase Crashlytics, which hold technical error details and never anything from your book. Google Play services downloads the on-device tool that Backdrops uses the first time it is needed. The privacy policy lists them all.</p>
+  <section class="part">
+    <h2 class="sec">Questions</h2>
+    <div class="faq">
+      <details><summary>Where does Parvulo store my baby&#x27;s photos?</summary><p>On your phone, in the app&#x27;s private storage. When you add a photo or video, Parvulo copies it into your book and leaves the original where it was. There is no Parvulo account and no server of ours. A copy goes to Google Drive only if you turn on Drive sharing.</p></details>
+      <details><summary>How does sharing with family work?</summary><p>It is optional. You connect your own Google account, and Parvulo makes a folder in your Drive holding your children&#x27;s names and dates, memories, notes, photos and videos. You share that folder by email. People you invite can see all of it but cannot change it. They open it in Drive and do not need Parvulo.</p></details>
+      <details><summary>Does Parvulo upload to Google Drive automatically?</summary><p>No. Nothing goes to Drive until you connect it, and after that a sync starts only from the Drive screens, for example when you tap Sync now. There is no background schedule. A sync you started can finish after you leave the app. You can set it to run on Wi-Fi only.</p></details>
+      <details><summary>Can I keep more than one child in Parvulo?</summary><p>Yes. One book holds several children, each with their own timeline, and you switch between them. Twins can be set up together. A photo can belong to more than one child. Siblings at the same age shows two children&#x27;s photos from the same age side by side.</p></details>
+      <details><summary>Does Parvulo track milestones and growth?</summary><p>Yes. It has a list of firsts, from the first cuddle to the first day at school, and you can add your own. Growth charts show weight, length and head size against CDC reference curves for babies and toddlers. Choose boy or girl so the right curves are drawn. The charts are not medical advice.</p></details>
+      <details><summary>Can I print my baby book or make a PDF?</summary><p>Yes. Make a PDF of one child&#x27;s book: a cover, a page for each month and a page for each milestone, with each photo under its date and age. Choose A4 or Letter, save it to your phone, then print or share it. Videos appear as words only, because a PDF cannot play them.</p></details>
+      <details><summary>How do I move my book to a new phone?</summary><p>Android&#x27;s own backup is turned off for Parvulo, so you move the book yourself. Save a ZIP file with Export my book, then restore it when you first open the app on the new phone. It carries everything, including growth entries. Restoring from Google Drive brings back photos, videos and notes only, using the same Google account.</p></details>
+      <details><summary>What happens to my book if I uninstall Parvulo?</summary><p>The book is deleted from your phone, with its photos, videos and notes. Save a ZIP file first, or turn on Drive sharing, if you want to keep it. A copy already in your Drive folder stays there until you delete it in Drive. Pictures you saved to your gallery stay in the gallery.</p></details>
+    </div>
+  </section>
 
-  <h2>Questions</h2>
-  <details><summary>Where does Parvulo store my baby&#x27;s photos?</summary><p>On your phone, in the app&#x27;s private storage. When you add a photo or video, Parvulo copies it into your book and leaves the original where it was. There is no Parvulo account and no server of ours. A copy goes to Google Drive only if you turn on Drive sharing.</p></details>
-  <details><summary>How does sharing with family work?</summary><p>It is optional. You connect your own Google account, and Parvulo makes a folder in your Drive holding your children&#x27;s names and dates, memories, notes, photos and videos. You share that folder by email. People you invite can see all of it but cannot change it. They open it in Drive and do not need Parvulo.</p></details>
-  <details><summary>Does Parvulo upload to Google Drive automatically?</summary><p>No. Nothing goes to Drive until you connect it, and after that a sync starts only from the Drive screens, for example when you tap Sync now. There is no background schedule. A sync you started can finish after you leave the app. You can set it to run on Wi-Fi only.</p></details>
-  <details><summary>Can I keep more than one child in Parvulo?</summary><p>Yes. One book holds several children, each with their own timeline, and you switch between them. Twins can be set up together. A photo can belong to more than one child. Siblings at the same age shows two children&#x27;s photos from the same age side by side.</p></details>
-  <details><summary>Does Parvulo track milestones and growth?</summary><p>Yes. It has a list of firsts, from the first cuddle to the first day at school, and you can add your own. Growth charts show weight, length and head size against CDC reference curves for babies and toddlers. Choose boy or girl so the right curves are drawn. The charts are not medical advice.</p></details>
-  <details><summary>Can I print my baby book or make a PDF?</summary><p>Yes. Make a PDF of one child&#x27;s book: a cover, a page for each month and a page for each milestone, with each photo under its date and age. Choose A4 or Letter, save it to your phone, then print or share it. Videos appear as words only, because a PDF cannot play them.</p></details>
-  <details><summary>How do I move my book to a new phone?</summary><p>Android&#x27;s own backup is turned off for Parvulo, so you move the book yourself. Save a ZIP file with Export my book, then restore it when you first open the app on the new phone. It carries everything, including growth entries. Restoring from Google Drive brings back photos, videos and notes only, using the same Google account.</p></details>
-  <details><summary>What happens to my book if I uninstall Parvulo?</summary><p>The book is deleted from your phone, with its photos, videos and notes. Save a ZIP file first, or turn on Drive sharing, if you want to keep it. A copy already in your Drive folder stays there until you delete it in Drive. Pictures you saved to your gallery stay in the gallery.</p></details>
+  <section class="part">
+    <h2 class="sec">More from LogicGateGames</h2>
+    <div class="more">
+    <a class="mini" href="/fotolok/"><img src="/icons/fotolok.png" alt="" width="46" height="46" loading="lazy"><span><b>Fotolok</b><small>A photo vault that opens from behind a working calculator.</small></span></a>
+    <a class="mini" href="/quinotes/"><img src="/icons/quinotes.png" alt="" width="46" height="46" loading="lazy"><span><b>QuiNotes</b><small>Notes and checklists, with search that reads the text inside your images.</small></span></a>
+    <a class="mini" href="/theca/"><img src="/icons/theca.png" alt="" width="46" height="46" loading="lazy"><span><b>Theca</b><small>A file manager, a cleaner and an encrypted vault in one app.</small></span></a>
+    <a class="mini" href="/diurna/"><img src="/icons/diurna.png" alt="" width="46" height="46" loading="lazy"><span><b>Diurna</b><small>A planner and journal you can restyle to suit how you think.</small></span></a>
+    <a class="mini" href="/permitto/"><img src="/icons/permitto.png" alt="" width="46" height="46" loading="lazy"><span><b>Permitto</b><small>Practice for the US learner&#x27;s permit test, for all 50 states and DC, in English and Spanish.</small></span></a>
+    <a class="mini" href="/wakem/"><img src="/icons/wakem.png" alt="" width="46" height="46" loading="lazy"><span><b>WAKEM</b><small>An alarm that stays on until you finish the task you set it.</small></span></a>
+    </div>
+    <p class="all"><a href="/">See all 26 apps and games &rarr;</a></p>
+  </section>
 
-  <h2>Requirements</h2>
-  <ul class="req">
-    <li>Android 8.0 or later</li>
-    <li>Phones and tablets</li>
-  </ul>
-
-  <h2>More from LogicGateGames</h2>
-  <div class="more">
-    <a class="mini" href="/fotolok/"><img src="/icons/fotolok.png" alt="" width="44" height="44" loading="lazy"><span><b>Fotolok</b><small>A photo vault that opens from behind a working calculator.</small></span></a>
-    <a class="mini" href="/quinotes/"><img src="/icons/quinotes.png" alt="" width="44" height="44" loading="lazy"><span><b>QuiNotes</b><small>Notes and checklists, with search that reads the text inside your images.</small></span></a>
-    <a class="mini" href="/theca/"><img src="/icons/theca.png" alt="" width="44" height="44" loading="lazy"><span><b>Theca</b><small>A file manager, a cleaner and an encrypted vault in one app.</small></span></a>
-    <a class="mini" href="/diurna/"><img src="/icons/diurna.png" alt="" width="44" height="44" loading="lazy"><span><b>Diurna</b><small>A planner and journal you can restyle to suit how you think.</small></span></a>
-    <a class="mini" href="/permitto/"><img src="/icons/permitto.png" alt="" width="44" height="44" loading="lazy"><span><b>Permitto</b><small>Practice for the US learner&#x27;s permit test, for all 50 states and DC, in English and Spanish.</small></span></a>
-    <a class="mini" href="/wakem/"><img src="/icons/wakem.png" alt="" width="44" height="44" loading="lazy"><span><b>WAKEM</b><small>An alarm that stays on until you finish the task you set it.</small></span></a>
-  </div>
-  <p class="all"><a href="/">See all 26 apps and games &rarr;</a></p>
-
-  <div class="contact">
-    <p><a href="/parvulo/privacy/">Privacy policy</a> &middot; <a href="/parvulo/terms/">Terms</a>.
-       Questions, bugs and feature requests go to <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a> &mdash; it is
-       read by the person who wrote the app.</p>
+  <div class="contact" id="contact">
+    <div><h2>Questions or ideas?</h2>
+      <p><a href="/parvulo/privacy/">Privacy policy</a> &middot; <a href="/parvulo/terms/">Terms</a>. Questions, bugs and feature requests go to <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a> &mdash; it is read by the person who wrote the app.</p></div>
+    <a class="btn" href="mailto:logicgategames@gmail.com">Email us</a>
   </div>
 </main>
-<footer>&copy; 2026 LogicGateGames LLC</footer>
+<footer><div class="wrap foot">
+  <span>&copy; 2026 LogicGateGames LLC</span>
+  <span><a href="https://play.google.com/store/apps/developer?id=LogicGateGames+LLC">LogicGateGames on Google Play</a> &middot; <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a></span>
+</div></footer>
 </body>
 </html>

@@ -6,310 +6,421 @@
 <title>LogicGateGames &mdash; Android apps and games</title>
 <meta name="description" content="26 Android apps and games by LogicGateGames LLC. They work on your device and none of them need an account. Privacy policy and terms for every app.">
 <meta name="theme-color" content="#2E6B52">
+<link rel="canonical" href="https://logicgategames.app/">
 <meta property="og:title" content="LogicGateGames">
 <meta property="og:description" content="26 Android apps and games.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://logicgategames.github.io">
+<meta property="og:url" content="https://logicgategames.app/">
+<meta property="og:image" content="https://logicgategames.app/icons/folio.png">
 <link rel="icon" href="/icons/folio.png">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#f7f8f7;--card:#fff;--ink:#1d2320;--muted:#5c6660;--line:#e4e8e5;--brand:#2E6B52;--brandink:#fff}
+:root{--bg:#f6f7f5;--card:#fff;--ink:#16201b;--muted:#59645e;--line:#e3e8e4;--brand:#2E6B52;--brand2:#1f4f3c;
+  --soft:#edf3ef;--shadow:0 1px 2px rgba(16,32,24,.05),0 8px 24px -12px rgba(16,32,24,.18);--r:18px}
 @media (prefers-color-scheme:dark){
-  :root{--bg:#12150f;--card:#1a1e19;--ink:#e8ece9;--muted:#9aa49e;--line:#2b312c;--brand:#3d8a6a;--brandink:#fff}
+  :root{--bg:#0f1311;--card:#171c19;--ink:#e9eeeb;--muted:#9ba69f;--line:#27302b;--brand:#4fa382;--brand2:#2E6B52;
+    --soft:#18221d;--shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -14px rgba(0,0,0,.7)}
 }
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-     background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
-header{background:var(--brand);color:var(--brandink);padding:44px 24px 40px}
-.wrap{max-width:860px;margin:0 auto}
-header h1{font-size:1.75rem;font-weight:700;letter-spacing:-.01em}
-header p{font-size:.98rem;opacity:.9;margin-top:6px}
-.badge{display:inline-block;margin-top:18px;line-height:0}
-.badge img{width:180px;height:auto}
-main{max-width:860px;margin:0 auto;padding:30px 24px 56px}
-.intro{font-size:1rem;color:var(--muted);max-width:60ch}
-h2{font-size:.82rem;font-weight:700;color:var(--muted);text-transform:uppercase;
-   letter-spacing:.09em;margin:38px 0 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;
-      display:flex;gap:14px;align-items:flex-start}
-.card img{width:56px;height:56px;border-radius:13px;flex:none;background:var(--line)}
-.card h3{font-size:.98rem;font-weight:650;line-height:1.3}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:72px}
+body{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+img{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);
+  backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:1.08rem;
+  color:var(--ink);text-decoration:none}
+.dot{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#3d8a6a,#1f4f3c);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+.links{display:flex;gap:22px}
+.links a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:550}
+.links a:hover{color:var(--ink)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;letter-spacing:-.025em;line-height:1.2}
+.secsub{color:var(--muted);margin-top:6px}
+.count{display:inline-block;margin-left:10px;font-size:.8rem;font-weight:700;vertical-align:middle;
+  color:var(--brand);background:var(--soft);border-radius:99px;padding:3px 10px;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:6px;font-weight:650;font-size:.88rem;text-decoration:none;
+  border-radius:99px;padding:8px 15px;background:var(--a,var(--brand));color:#fff;transition:filter .15s}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--muted)}
+.badge{display:inline-block;line-height:0}
+.badge img{height:56px;width:auto}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.85rem}
+.foot{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:var(--muted)}
+.contact{margin:72px 0 56px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;
+  box-shadow:var(--shadow);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.contact h2{font-size:1.35rem;font-weight:800;letter-spacing:-.02em}
+.contact p{color:var(--muted);margin-top:4px;max-width:60ch}
+@media (max-width:560px){.links{gap:14px}.links a.hide{display:none}.contact{padding:24px}}
+
+.hero{position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1200px 500px at 85% -10%,#4fa382 0,transparent 60%),
+             radial-gradient(900px 500px at -10% 120%,#173d2e 0,transparent 60%),linear-gradient(135deg,#2E6B52,#1d4a38)}
+.heroin{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:76px 24px 84px}
+.hero h1{font-size:clamp(2.4rem,5.4vw,3.9rem);font-weight:850;letter-spacing:-.035em;line-height:1.02}
+.hero .lead{font-size:clamp(1.15rem,2vw,1.4rem);font-weight:600;opacity:.95;margin-top:12px}
+.hero .intro{opacity:.85;margin-top:16px;max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.cta .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
+.cta .btn.ghost:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;align-items:start;transform:rotate(-8deg) scale(1.06);
+  -webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent);mask-image:radial-gradient(closest-side,#000 70%,transparent)}
+.mosaic a{display:block;line-height:0;border-radius:22%;overflow:hidden;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);
+  transition:transform .2s}
+.mosaic a:hover{transform:translateY(-4px) scale(1.06)}
+.mosaic img{width:100%;height:auto;aspect-ratio:1}
+.mosaic a:nth-child(even){margin-top:22px}
+section.block{padding:72px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:28px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;
+  display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow);transition:transform .18s,border-color .18s}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;border-radius:var(--r) var(--r) 0 0;
+  background:var(--a);opacity:.9}
+.card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--a) 45%,var(--line))}
+.head{display:flex;gap:14px;align-items:center}
+.head img{width:60px;height:60px;border-radius:15px;flex:none;background:var(--line)}
+.card h3{font-size:1.08rem;font-weight:750;letter-spacing:-.01em;line-height:1.25}
 .card h3 a{color:inherit;text-decoration:none}
-.card h3 a:hover{color:var(--brand);text-decoration:underline}
-.pic{flex:none;line-height:0}
-.card p{font-size:.88rem;color:var(--muted);margin:5px 0 9px}
-.body{min-width:0}
-.get{display:inline-block;font-size:.85rem;font-weight:600;color:var(--brand);text-decoration:none}
-.get:hover{text-decoration:underline}
-.legal{margin-top:7px;font-size:.76rem;color:var(--muted)}
-.legal a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
-.legal a:hover{color:var(--brand)}
-.contact{margin-top:38px;padding-top:22px;border-top:1px solid var(--line);
-         font-size:.95rem;color:var(--muted)}
-.contact a{color:var(--brand)}
-footer{text-align:center;padding:26px 24px 44px;font-size:.78rem;color:var(--muted)}
-@media (max-width:420px){.grid{grid-template-columns:1fr}}
+.card h3 a::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.card .sub{font-size:.82rem;color:var(--a);font-weight:650;margin-top:2px;filter:saturate(1.1)}
+.card .blurb{font-size:.93rem;color:var(--muted);flex:1}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative;z-index:1}
+.actions .play{font-size:.84rem;font-weight:650;color:var(--ink);text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+.actions .play:hover{text-decoration:underline}
+.legal{font-size:.76rem;color:var(--muted);position:relative;z-index:1}
+.legal a{color:var(--muted);text-decoration:none}
+.legal a:hover{color:var(--ink);text-decoration:underline}
+.games{margin-top:84px;padding:72px 0 80px;color:#eef0ff;
+  background:radial-gradient(700px 360px at 90% 0,rgba(168,85,247,.35),transparent 70%),
+             radial-gradient(700px 360px at 0 100%,rgba(34,211,238,.25),transparent 70%),#0c0e1c}
+.games .secsub{color:#a8acd0}
+.games .count{background:rgba(255,255,255,.1);color:#c9b6ff}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:18px;margin-top:28px}
+.game{position:relative;background:#151830;border:1px solid #262a4d;border-radius:var(--r);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .18s,border-color .18s}
+.game:hover{transform:translateY(-3px);border-color:var(--a)}
+.game .shot{aspect-ratio:1;background:#1c2040;overflow:hidden}
+.game .shot img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.game .gb{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.game .head img{width:48px;height:48px;border-radius:12px}
+.game h3{font-size:1.02rem;font-weight:750}
+.game h3 a{color:#fff;text-decoration:none}
+.game h3 a::after{content:"";position:absolute;inset:0}
+.game p{font-size:.88rem;color:#a8acd0;flex:1}
+.game .actions .play{color:#fff}
+.game .legal,.game .legal a{color:#8a8fb8}
+@media (max-width:880px){.heroin{grid-template-columns:1fr;padding:56px 24px 40px}
+  .mosaic{grid-template-columns:repeat(7,1fr);gap:10px;transform:rotate(-6deg);margin:8px -40px 0}
+  .mosaic a:nth-child(n+22){display:none}}
+@media (max-width:420px){.grid{grid-template-columns:1fr}.mosaic{grid-template-columns:repeat(5,1fr)}
+  .mosaic a:nth-child(n+16){display:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <h1>LogicGateGames</h1>
-  <p>Android apps and games.</p>
-  <a class="badge" href="https://play.google.com/store/apps/developer?id=LogicGateGames+LLC"><img src="/assets/google-play-badge.png"
-     alt="Get it on Google Play" width="180" height="70"></a>
+<nav class="nav"><div class="wrap navin">
+  <a class="brand" href="/"><span class="dot"></span>LogicGateGames</a>
+  <div class="links"><a href="/#apps">Apps</a><a href="/#games">Games</a><a class="hide" href="#contact">Contact</a></div>
+</div></nav>
+<header class="hero"><div class="wrap heroin">
+  <div>
+    <h1>LogicGateGames</h1>
+    <p class="lead">Android apps and games.</p>
+    <p class="intro">Small, focused apps that do their work on your device. None of them ask you to make an account, and every app has its privacy policy and terms linked below.</p>
+    <div class="cta">
+      <a class="badge" href="https://play.google.com/store/apps/developer?id=LogicGateGames+LLC"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="144" height="56"></a>
+      <a class="btn ghost" href="#apps">See all 26 apps and games</a>
+    </div>
+  </div>
+  <div class="mosaic" aria-hidden="true">
+    <a href="/folio/"><img src="/icons/folio.png" alt="" width="96" height="96"></a>
+    <a href="/wakem/"><img src="/icons/wakem.png" alt="" width="96" height="96"></a>
+    <a href="/fotolok/"><img src="/icons/fotolok.png" alt="" width="96" height="96"></a>
+    <a href="/halto/"><img src="/icons/halto.png" alt="" width="96" height="96"></a>
+    <a href="/budgetcrew/"><img src="/icons/budgetcrew.png" alt="" width="96" height="96"></a>
+    <a href="/savelinks/"><img src="/icons/savelinks.png" alt="" width="96" height="96"></a>
+    <a href="/diurna/"><img src="/icons/diurna.png" alt="" width="96" height="96"></a>
+    <a href="/quinotes/"><img src="/icons/quinotes.png" alt="" width="96" height="96"></a>
+    <a href="/cerno/"><img src="/icons/cerno.png" alt="" width="96" height="96"></a>
+    <a href="/theca/"><img src="/icons/theca.png" alt="" width="96" height="96"></a>
+    <a href="/permitto/"><img src="/icons/permitto.png" alt="" width="96" height="96"></a>
+    <a href="/pixport/"><img src="/icons/pixport.png" alt="" width="96" height="96"></a>
+    <a href="/formo/"><img src="/icons/formo.png" alt="" width="96" height="96"></a>
+    <a href="/sigla/"><img src="/icons/sigla.png" alt="" width="96" height="96"></a>
+    <a href="/scrivox/"><img src="/icons/scrivox.png" alt="" width="96" height="96"></a>
+    <a href="/setlisto/"><img src="/icons/setlisto.png" alt="" width="96" height="96"></a>
+    <a href="/oratio/"><img src="/icons/oratio.png" alt="" width="96" height="96"></a>
+    <a href="/tabulo/"><img src="/icons/tabulo.png" alt="" width="96" height="96"></a>
+    <a href="/cobrio/"><img src="/icons/cobrio.png" alt="" width="96" height="96"></a>
+    <a href="/parvulo/"><img src="/icons/parvulo.png" alt="" width="96" height="96"></a>
+    <a href="/snoreto/"><img src="/icons/snoreto.png" alt="" width="96" height="96"></a>
+    <a href="/differencia/"><img src="/icons/differencia.png" alt="" width="96" height="96"></a>
+    <a href="/neon-crosser/"><img src="/icons/neon-crosser.png" alt="" width="96" height="96"></a>
+    <a href="/number-tail/"><img src="/icons/number-tail.png" alt="" width="96" height="96"></a>
+    <a href="/opmatch/"><img src="/icons/opmatch.png" alt="" width="96" height="96"></a>
+    <a href="/puzzle-vault/"><img src="/icons/puzzle-vault.png" alt="" width="96" height="96"></a>
+  </div>
 </div></header>
 <main>
-  <p class="intro">Small, focused apps that do their work on your device. None of them ask you
-     to make an account. Most paid features unlock with a single purchase rather than a
-     subscription, and every app has its privacy policy and terms linked below.</p>
-
-  <h2>Apps &middot; 21</h2>
-  <div class="grid">
-    <div class="card">
-      <a class="pic" href="/folio/"><img src="/icons/folio.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/folio/">Folio PDF Editor, Reader, Scan</a></h3>
-        <p>Read, annotate and edit PDFs. Scanning, redaction and Office-to-PDF included.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.folio">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/folio/privacy/">Privacy</a> &middot; <a href="/folio/terms/">Terms</a></div>
+  <section class="block wrap" id="apps">
+    <h2 class="sec">Apps<span class="count">21</span></h2>
+    <div class="grid">
+    <article class="card" style="--a:#e61c1c">
+      <div class="head">
+        <img src="/icons/folio.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/folio/">Folio PDF Editor, Reader, Scan</a></h3><p class="sub"></p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/wakem/"><img src="/icons/wakem.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/wakem/">WAKEM: Mission Alarm Clock</a></h3>
-        <p>An alarm that stays on until you finish the task you set it.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.wakem">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/wakem/privacy/">Privacy</a> &middot; <a href="/wakem/terms/">Terms</a></div>
+      <p class="blurb">Read, annotate and edit PDFs. Scanning, redaction and Office-to-PDF included.</p>
+      <div class="actions"><a class="btn" href="/folio/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.folio"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/folio/privacy/">Privacy</a> &middot; <a href="/folio/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#25709e">
+      <div class="head">
+        <img src="/icons/wakem.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/wakem/">WAKEM</a></h3><p class="sub">Mission Alarm Clock</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/fotolok/"><img src="/icons/fotolok.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/fotolok/">Fotolok: Photo Vault Lock</a></h3>
-        <p>A photo vault that opens from behind a working calculator.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.fotolok">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/fotolok/privacy/">Privacy</a> &middot; <a href="/fotolok/terms/">Terms</a></div>
+      <p class="blurb">An alarm that stays on until you finish the task you set it.</p>
+      <div class="actions"><a class="btn" href="/wakem/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.wakem"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/wakem/privacy/">Privacy</a> &middot; <a href="/wakem/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#1e7e4c">
+      <div class="head">
+        <img src="/icons/fotolok.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/fotolok/">Fotolok</a></h3><p class="sub">Photo Vault Lock</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/halto/"><img src="/icons/halto.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/halto/">Halto - App Blocker &amp; Focus</a></h3>
-        <p>Block the apps that eat your day, on a schedule you set.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.halto">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/halto/privacy/">Privacy</a> &middot; <a href="/halto/terms/">Terms</a></div>
+      <p class="blurb">A photo vault that opens from behind a working calculator.</p>
+      <div class="actions"><a class="btn" href="/fotolok/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.fotolok"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/fotolok/privacy/">Privacy</a> &middot; <a href="/fotolok/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#747065">
+      <div class="head">
+        <img src="/icons/halto.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/halto/">Halto</a></h3><p class="sub">App Blocker &amp; Focus</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/budgetcrew/"><img src="/icons/budgetcrew.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/budgetcrew/">BudgetCrew: Family Budget</a></h3>
-        <p>Track and split shared expenses. Syncs phone to phone, with no server in between.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.budgetcrew">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/budgetcrew/privacy/">Privacy</a> &middot; <a href="/budgetcrew/terms/">Terms</a></div>
+      <p class="blurb">Block the apps that eat your day, on a schedule you set.</p>
+      <div class="actions"><a class="btn" href="/halto/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.halto"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/halto/privacy/">Privacy</a> &middot; <a href="/halto/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#b16024">
+      <div class="head">
+        <img src="/icons/budgetcrew.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/budgetcrew/">BudgetCrew</a></h3><p class="sub">Family Budget</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/savelinks/"><img src="/icons/savelinks.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/savelinks/">Save Links: Read Later &amp; Sort</a></h3>
-        <p>Save a link or a note from any app and it files itself.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.savelinks">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/savelinks/privacy/">Privacy</a> &middot; <a href="/savelinks/terms/">Terms</a></div>
+      <p class="blurb">Track and split shared expenses. Syncs phone to phone, with no server in between.</p>
+      <div class="actions"><a class="btn" href="/budgetcrew/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.budgetcrew"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/budgetcrew/privacy/">Privacy</a> &middot; <a href="/budgetcrew/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#2f6edf">
+      <div class="head">
+        <img src="/icons/savelinks.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/savelinks/">Save Links</a></h3><p class="sub">Read Later &amp; Sort</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/diurna/"><img src="/icons/diurna.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/diurna/">Diurna: Journal &amp; Planner</a></h3>
-        <p>A planner and journal you can restyle to suit how you think.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.diurna">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/diurna/privacy/">Privacy</a> &middot; <a href="/diurna/terms/">Terms</a></div>
+      <p class="blurb">Save a link or a note from any app and it files itself.</p>
+      <div class="actions"><a class="btn" href="/savelinks/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.savelinks"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/savelinks/privacy/">Privacy</a> &middot; <a href="/savelinks/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#1e3a58">
+      <div class="head">
+        <img src="/icons/diurna.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/diurna/">Diurna</a></h3><p class="sub">Journal &amp; Planner</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/quinotes/"><img src="/icons/quinotes.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/quinotes/">QuiNotes: Notes &amp; Checklists</a></h3>
-        <p>Notes and checklists, with search that reads the text inside your images.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.quinotes">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/quinotes/privacy/">Privacy</a> &middot; <a href="/quinotes/terms/">Terms</a></div>
+      <p class="blurb">A planner and journal you can restyle to suit how you think.</p>
+      <div class="actions"><a class="btn" href="/diurna/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.diurna"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/diurna/privacy/">Privacy</a> &middot; <a href="/diurna/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#b5513c">
+      <div class="head">
+        <img src="/icons/quinotes.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/quinotes/">QuiNotes</a></h3><p class="sub">Notes &amp; Checklists</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/cerno/"><img src="/icons/cerno.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/cerno/">Cerno: Swipe Photo Cleaner</a></h3>
-        <p>Find and clear the photos quietly filling up your gallery.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.cerno">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/cerno/privacy/">Privacy</a> &middot; <a href="/cerno/terms/">Terms</a></div>
+      <p class="blurb">Notes and checklists, with search that reads the text inside your images.</p>
+      <div class="actions"><a class="btn" href="/quinotes/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.quinotes"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/quinotes/privacy/">Privacy</a> &middot; <a href="/quinotes/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#285944">
+      <div class="head">
+        <img src="/icons/cerno.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/cerno/">Cerno</a></h3><p class="sub">Swipe Photo Cleaner</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/theca/"><img src="/icons/theca.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/theca/">Theca: File Manager &amp; Vault</a></h3>
-        <p>A file manager, a cleaner and an encrypted vault in one app.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.theca">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/theca/privacy/">Privacy</a> &middot; <a href="/theca/terms/">Terms</a></div>
+      <p class="blurb">Find and clear the photos quietly filling up your gallery.</p>
+      <div class="actions"><a class="btn" href="/cerno/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.cerno"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/cerno/privacy/">Privacy</a> &middot; <a href="/cerno/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#0d6170">
+      <div class="head">
+        <img src="/icons/theca.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/theca/">Theca</a></h3><p class="sub">File Manager &amp; Vault</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/permitto/"><img src="/icons/permitto.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/permitto/">Permitto: DMV Permit Practice</a></h3>
-        <p>Practice for the US learner&#x27;s permit test, for all 50 states and DC, in English and Spanish.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.permitto">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/permitto/privacy/">Privacy</a> &middot; <a href="/permitto/terms/">Terms</a></div>
+      <p class="blurb">A file manager, a cleaner and an encrypted vault in one app.</p>
+      <div class="actions"><a class="btn" href="/theca/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.theca"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/theca/privacy/">Privacy</a> &middot; <a href="/theca/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#0b6b3a">
+      <div class="head">
+        <img src="/icons/permitto.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/permitto/">Permitto</a></h3><p class="sub">DMV Permit Practice</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/pixport/"><img src="/icons/pixport.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/pixport/">PixPort: Passport &amp; Visa Photo</a></h3>
-        <p>Passport and visa photos, sized to the country&#x27;s rules, taken on your phone.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.pixport">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/pixport/privacy/">Privacy</a> &middot; <a href="/pixport/terms/">Terms</a></div>
+      <p class="blurb">Practice for the US learner&#x27;s permit test, for all 50 states and DC, in English and Spanish.</p>
+      <div class="actions"><a class="btn" href="/permitto/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.permitto"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/permitto/privacy/">Privacy</a> &middot; <a href="/permitto/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#0d3b66">
+      <div class="head">
+        <img src="/icons/pixport.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/pixport/">PixPort</a></h3><p class="sub">Passport &amp; Visa Photo</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/formo/"><img src="/icons/formo.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/formo/">Formo: Batch Photo Resizer</a></h3>
-        <p>Resize, compress, convert and watermark photos in batches. Originals untouched.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.formo">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/formo/privacy/">Privacy</a> &middot; <a href="/formo/terms/">Terms</a></div>
+      <p class="blurb">Passport and visa photos, sized to the country&#x27;s rules, taken on your phone.</p>
+      <div class="actions"><a class="btn" href="/pixport/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.pixport"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/pixport/privacy/">Privacy</a> &middot; <a href="/pixport/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#7053b3">
+      <div class="head">
+        <img src="/icons/formo.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/formo/">Formo</a></h3><p class="sub">Batch Photo Resizer</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/sigla/"><img src="/icons/sigla.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/sigla/">Sigla: Gesture Shortcuts</a></h3>
-        <p>Draw a shape anywhere on screen to launch an app.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.sigla">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/sigla/privacy/">Privacy</a> &middot; <a href="/sigla/terms/">Terms</a></div>
+      <p class="blurb">Resize, compress, convert and watermark photos in batches. Originals untouched.</p>
+      <div class="actions"><a class="btn" href="/formo/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.formo"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/formo/privacy/">Privacy</a> &middot; <a href="/formo/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#6d3de0">
+      <div class="head">
+        <img src="/icons/sigla.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/sigla/">Sigla</a></h3><p class="sub">Gesture Shortcuts</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/scrivox/"><img src="/icons/scrivox.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/scrivox/">Scrivox: Record &amp; Transcribe</a></h3>
-        <p>Speech turned into text on the device itself.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.scrivox">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/scrivox/privacy.html">Privacy</a> &middot; <a href="/scrivox/terms.html">Terms</a></div>
+      <p class="blurb">Draw a shape anywhere on screen to launch an app.</p>
+      <div class="actions"><a class="btn" href="/sigla/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.sigla"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/sigla/privacy/">Privacy</a> &middot; <a href="/sigla/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#2541f2">
+      <div class="head">
+        <img src="/icons/scrivox.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/scrivox/">Scrivox</a></h3><p class="sub">Record &amp; Transcribe</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/setlisto/"><img src="/icons/setlisto.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/setlisto/">Setlisto: Sheet Music Reader</a></h3>
-        <p>Your sheet music and setlists on stage. Turn pages with a Bluetooth pedal.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.setlisto">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/setlisto/privacy/">Privacy</a> &middot; <a href="/setlisto/terms/">Terms</a></div>
+      <p class="blurb">Speech turned into text on the device itself.</p>
+      <div class="actions"><a class="btn" href="/scrivox/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.scrivox"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/scrivox/privacy.html">Privacy</a> &middot; <a href="/scrivox/terms.html">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#6e2e63">
+      <div class="head">
+        <img src="/icons/setlisto.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/setlisto/">Setlisto</a></h3><p class="sub">Sheet Music Reader</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/oratio/"><img src="/icons/oratio.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/oratio/">Oratio: Teleprompter for Video</a></h3>
-        <p>A teleprompter that scrolls as you speak. Record yourself with your script on screen.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.oratio">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/oratio/privacy/">Privacy</a> &middot; <a href="/oratio/terms/">Terms</a></div>
+      <p class="blurb">Your sheet music and setlists on stage. Turn pages with a Bluetooth pedal.</p>
+      <div class="actions"><a class="btn" href="/setlisto/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.setlisto"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/setlisto/privacy/">Privacy</a> &middot; <a href="/setlisto/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#106572">
+      <div class="head">
+        <img src="/icons/oratio.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/oratio/">Oratio</a></h3><p class="sub">Teleprompter for Video</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/tabulo/"><img src="/icons/tabulo.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/tabulo/">Tabulo: Home Screen Widgets</a></h3>
-        <p>Home screen widgets you style yourself: clocks, calendars, checklists and more.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.tabulo">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/tabulo/privacy/">Privacy</a> &middot; <a href="/tabulo/terms/">Terms</a></div>
+      <p class="blurb">A teleprompter that scrolls as you speak. Record yourself with your script on screen.</p>
+      <div class="actions"><a class="btn" href="/oratio/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.oratio"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/oratio/privacy/">Privacy</a> &middot; <a href="/oratio/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#1f5d65">
+      <div class="head">
+        <img src="/icons/tabulo.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/tabulo/">Tabulo</a></h3><p class="sub">Home Screen Widgets</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/cobrio/"><img src="/icons/cobrio.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/cobrio/">Cobrio: Invoice Maker &amp; Quotes</a></h3>
-        <p>Make invoices, estimates and receipts as PDFs on your phone.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.cobrio">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/cobrio/privacy/">Privacy</a> &middot; <a href="/cobrio/terms/">Terms</a></div>
+      <p class="blurb">Home screen widgets you style yourself: clocks, calendars, checklists and more.</p>
+      <div class="actions"><a class="btn" href="/tabulo/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.tabulo"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/tabulo/privacy/">Privacy</a> &middot; <a href="/tabulo/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#0c6c58">
+      <div class="head">
+        <img src="/icons/cobrio.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/cobrio/">Cobrio</a></h3><p class="sub">Invoice Maker &amp; Quotes</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/parvulo/"><img src="/icons/parvulo.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/parvulo/">Parvulo: Baby Book &amp; Album</a></h3>
-        <p>A baby book and photo album: milestones, growth charts and keepsakes.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.parvulo">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/parvulo/privacy/">Privacy</a> &middot; <a href="/parvulo/terms/">Terms</a></div>
+      <p class="blurb">Make invoices, estimates and receipts as PDFs on your phone.</p>
+      <div class="actions"><a class="btn" href="/cobrio/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.cobrio"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/cobrio/privacy/">Privacy</a> &middot; <a href="/cobrio/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#b95544">
+      <div class="head">
+        <img src="/icons/parvulo.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/parvulo/">Parvulo</a></h3><p class="sub">Baby Book &amp; Album</p></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/snoreto/"><img src="/icons/snoreto.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/snoreto/">Snoreto: Snore Recorder</a></h3>
-        <p>Records the night and shows when you snored. Recordings never leave your phone.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.snoreto">Get it on Google Play &rarr;</a>
-        <div class="legal"><a href="/snoreto/privacy/">Privacy</a> &middot; <a href="/snoreto/terms/">Terms</a></div>
+      <p class="blurb">A baby book and photo album: milestones, growth charts and keepsakes.</p>
+      <div class="actions"><a class="btn" href="/parvulo/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.parvulo"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/parvulo/privacy/">Privacy</a> &middot; <a href="/parvulo/terms/">Terms</a></div>
+    </article>
+    <article class="card" style="--a:#1a1740">
+      <div class="head">
+        <img src="/icons/snoreto.png" alt="" width="60" height="60" loading="lazy">
+        <div><h3><a href="/snoreto/">Snoreto</a></h3><p class="sub">Snore Recorder</p></div>
       </div>
+      <p class="blurb">Records the night and shows when you snored. Recordings never leave your phone.</p>
+      <div class="actions"><a class="btn" href="/snoreto/">Learn more</a><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.snoreto"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
+      <div class="legal"><a href="/snoreto/privacy/">Privacy</a> &middot; <a href="/snoreto/terms/">Terms</a></div>
+    </article>
     </div>
-  </div>
-
-  <h2>Games &middot; 5</h2>
-  <div class="grid">
-    <div class="card">
-      <a class="pic" href="/differencia/"><img src="/icons/differencia.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/differencia/">Differencia</a></h3>
+  </section>
+  <section class="games" id="games"><div class="wrap">
+    <h2 class="sec">Games<span class="count">5</span></h2>
+    <div class="ggrid">
+    <article class="game" style="--a:#164c41">
+      <div class="shot"><img src="/shots/differencia/1.webp" alt="" loading="lazy"></div>
+      <div class="gb">
+        <div class="head"><img src="/icons/differencia.png" alt="" width="48" height="48" loading="lazy"><h3><a href="/differencia/">Differencia</a></h3></div>
         <p>Spot what changed between two pictures.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.Differencia">Get it on Google Play &rarr;</a>
+        <div class="actions"><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.Differencia"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
         <div class="legal"><a href="/differencia/privacy/">Privacy</a> &middot; <a href="/differencia/terms/">Terms</a></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/neon-crosser/"><img src="/icons/neon-crosser.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/neon-crosser/">NeonCrosser</a></h3>
+    </article>
+    <article class="game" style="--a:#2a8383">
+      <div class="shot"><img src="/shots/neon-crosser/1.webp" alt="" loading="lazy"></div>
+      <div class="gb">
+        <div class="head"><img src="/icons/neon-crosser.png" alt="" width="48" height="48" loading="lazy"><h3><a href="/neon-crosser/">NeonCrosser</a></h3></div>
         <p>Cross the neon traffic without getting hit.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.NeonCrosser">Get it on Google Play &rarr;</a>
+        <div class="actions"><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.NeonCrosser"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
         <div class="legal"><a href="/neon-crosser/privacy/">Privacy</a> &middot; <a href="/neon-crosser/terms/">Terms</a></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/number-tail/"><img src="/icons/number-tail.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/number-tail/">Number Tail</a></h3>
+    </article>
+    <article class="game" style="--a:#168570">
+      <div class="shot"><img src="/shots/number-tail/1.webp" alt="" loading="lazy"></div>
+      <div class="gb">
+        <div class="head"><img src="/icons/number-tail.png" alt="" width="48" height="48" loading="lazy"><h3><a href="/number-tail/">Number Tail</a></h3></div>
         <p>Chain the numbers together in the right order.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.numbertail">Get it on Google Play &rarr;</a>
+        <div class="actions"><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.numbertail"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
         <div class="legal"><a href="/number-tail/privacy/">Privacy</a> &middot; <a href="/number-tail/terms/">Terms</a></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/opmatch/"><img src="/icons/opmatch.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/opmatch/">OpMatch</a></h3>
+    </article>
+    <article class="game" style="--a:#191c2f">
+      <div class="shot"><img src="/shots/opmatch/1.webp" alt="" loading="lazy"></div>
+      <div class="gb">
+        <div class="head"><img src="/icons/opmatch.png" alt="" width="48" height="48" loading="lazy"><h3><a href="/opmatch/">OpMatch</a></h3></div>
         <p>Match each equation to the answer it makes.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.OpMatch">Get it on Google Play &rarr;</a>
+        <div class="actions"><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.OpMatch"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
         <div class="legal"><a href="/opmatch/privacy/">Privacy</a> &middot; <a href="/opmatch/terms/">Terms</a></div>
       </div>
-    </div>
-    <div class="card">
-      <a class="pic" href="/puzzle-vault/"><img src="/icons/puzzle-vault.png" alt="" width="56" height="56" loading="lazy"></a>
-      <div class="body">
-        <h3><a href="/puzzle-vault/">Logic Puzzles Vault</a></h3>
+    </article>
+    <article class="game" style="--a:#887024">
+      <div class="shot"><img src="/shots/puzzle-vault/1.webp" alt="" loading="lazy"></div>
+      <div class="gb">
+        <div class="head"><img src="/icons/puzzle-vault.png" alt="" width="48" height="48" loading="lazy"><h3><a href="/puzzle-vault/">Logic Puzzles Vault</a></h3></div>
         <p>Twenty-four logic puzzle games in one app.</p>
-        <a class="get" href="https://play.google.com/store/apps/details?id=com.logicgategames.puzzlevault">Get it on Google Play &rarr;</a>
+        <div class="actions"><a class="play" href="https://play.google.com/store/apps/details?id=com.logicgategames.puzzlevault"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg> Google Play</a></div>
         <div class="legal"><a href="/puzzle-vault/privacy/">Privacy</a> &middot; <a href="/puzzle-vault/terms/">Terms</a></div>
       </div>
+    </article>
     </div>
+  </div></section>
+  <div class="wrap">
+  <div class="contact" id="contact">
+    <div><h2>Questions or ideas?</h2>
+      <p>All of them are on Google Play. Questions, bugs and feature requests go to <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a> &mdash; it is read by the person who wrote the apps.</p></div>
+    <a class="btn" href="mailto:logicgategames@gmail.com">Email us</a>
   </div>
-
-  <div class="contact">
-    <p>All of them on <a href="https://play.google.com/store/apps/developer?id=LogicGateGames+LLC">Google Play</a>. Questions, bugs and feature requests go to
-       <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a> &mdash; it is read by the person who wrote the apps.</p>
   </div>
 </main>
-<footer>&copy; 2026 LogicGateGames LLC</footer>
+<footer><div class="wrap foot">
+  <span>&copy; 2026 LogicGateGames LLC</span>
+  <span><a href="https://play.google.com/store/apps/developer?id=LogicGateGames+LLC">LogicGateGames on Google Play</a> &middot; <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a></span>
+</div></footer>
 </body>
 </html>

@@ -5,81 +5,114 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Halto - App Blocker &amp; Focus &mdash; Block distracting apps with focus sessions, schedules and a strict mode.</title>
 <meta name="description" content="Halto is an app blocker and focus app for Android. Start a focus session, or set a schedule, and when you open an app you chose to block, Halto covers it with a block screen that shows how much time is left. Halto blocks apps, not websites. It needs two permissions you grant in Android settings,">
-<meta name="theme-color" content="#2E6B52">
-<link rel="canonical" href="https://logicgategames.github.io/halto/">
+<meta name="theme-color" content="#747065">
+<link rel="canonical" href="https://logicgategames.app/halto/">
 <meta property="og:title" content="Halto - App Blocker &amp; Focus">
 <meta property="og:description" content="Block distracting apps with focus sessions, schedules and a strict mode.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://logicgategames.github.io/halto/">
-<meta property="og:image" content="https://logicgategames.github.io/icons/halto.png">
+<meta property="og:url" content="https://logicgategames.app/halto/">
+<meta property="og:image" content="https://logicgategames.app/icons/halto.png">
 <link rel="icon" href="/icons/halto.png">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#f7f8f7;--card:#fff;--ink:#1d2320;--muted:#5c6660;--line:#e4e8e5;--brand:#2E6B52;--brandink:#fff}
+:root{--bg:#f6f7f5;--card:#fff;--ink:#16201b;--muted:#59645e;--line:#e3e8e4;--brand:#2E6B52;--brand2:#1f4f3c;
+  --soft:#edf3ef;--shadow:0 1px 2px rgba(16,32,24,.05),0 8px 24px -12px rgba(16,32,24,.18);--r:18px}
 @media (prefers-color-scheme:dark){
-  :root{--bg:#12150f;--card:#1a1e19;--ink:#e8ece9;--muted:#9aa49e;--line:#2b312c;--brand:#3d8a6a;--brandink:#fff}
+  :root{--bg:#0f1311;--card:#171c19;--ink:#e9eeeb;--muted:#9ba69f;--line:#27302b;--brand:#4fa382;--brand2:#2E6B52;
+    --soft:#18221d;--shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -14px rgba(0,0,0,.7)}
 }
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-     background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
-header{background:var(--brand);color:var(--brandink);padding:44px 24px 40px}
-.wrap{max-width:860px;margin:0 auto}
-header h1{font-size:1.75rem;font-weight:700;letter-spacing:-.01em}
-header p{font-size:.98rem;opacity:.9;margin-top:6px}
-.badge{display:inline-block;margin-top:18px;line-height:0}
-.badge img{width:180px;height:auto}
-main{max-width:860px;margin:0 auto;padding:30px 24px 56px}
-.intro{font-size:1rem;color:var(--muted);max-width:60ch}
-h2{font-size:.82rem;font-weight:700;color:var(--muted);text-transform:uppercase;
-   letter-spacing:.09em;margin:38px 0 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;
-      display:flex;gap:14px;align-items:flex-start}
-.card img{width:56px;height:56px;border-radius:13px;flex:none;background:var(--line)}
-.card h3{font-size:.98rem;font-weight:650;line-height:1.3}
-.card h3 a{color:inherit;text-decoration:none}
-.card h3 a:hover{color:var(--brand);text-decoration:underline}
-.pic{flex:none;line-height:0}
-.card p{font-size:.88rem;color:var(--muted);margin:5px 0 9px}
-.body{min-width:0}
-.get{display:inline-block;font-size:.85rem;font-weight:600;color:var(--brand);text-decoration:none}
-.get:hover{text-decoration:underline}
-.legal{margin-top:7px;font-size:.76rem;color:var(--muted)}
-.legal a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
-.legal a:hover{color:var(--brand)}
-.contact{margin-top:38px;padding-top:22px;border-top:1px solid var(--line);
-         font-size:.95rem;color:var(--muted)}
-.contact a{color:var(--brand)}
-footer{text-align:center;padding:26px 24px 44px;font-size:.78rem;color:var(--muted)}
-@media (max-width:420px){.grid{grid-template-columns:1fr}}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:72px}
+body{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+img{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);
+  backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:1.08rem;
+  color:var(--ink);text-decoration:none}
+.dot{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#3d8a6a,#1f4f3c);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+.links{display:flex;gap:22px}
+.links a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:550}
+.links a:hover{color:var(--ink)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;letter-spacing:-.025em;line-height:1.2}
+.secsub{color:var(--muted);margin-top:6px}
+.count{display:inline-block;margin-left:10px;font-size:.8rem;font-weight:700;vertical-align:middle;
+  color:var(--brand);background:var(--soft);border-radius:99px;padding:3px 10px;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:6px;font-weight:650;font-size:.88rem;text-decoration:none;
+  border-radius:99px;padding:8px 15px;background:var(--a,var(--brand));color:#fff;transition:filter .15s}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--muted)}
+.badge{display:inline-block;line-height:0}
+.badge img{height:56px;width:auto}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.85rem}
+.foot{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:var(--muted)}
+.contact{margin:72px 0 56px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;
+  box-shadow:var(--shadow);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.contact h2{font-size:1.35rem;font-weight:800;letter-spacing:-.02em}
+.contact p{color:var(--muted);margin-top:4px;max-width:60ch}
+@media (max-width:560px){.links{gap:14px}.links a.hide{display:none}.contact{padding:24px}}
 
-header .top{display:flex;gap:18px;align-items:center}
-header .top img{width:72px;height:72px;border-radius:16px;flex:none;background:#fff}
-.back{display:inline-block;margin-bottom:18px;font-size:.85rem;color:var(--brandink);opacity:.85;text-decoration:none}
+.apphero{position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(900px 420px at 90% -20%,color-mix(in srgb,var(--a) 55%,#fff) 0,transparent 60%),
+             linear-gradient(135deg,var(--a),color-mix(in srgb,var(--a) 55%,#000))}
+.apphin{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:44px 24px 60px}
+.back{display:inline-flex;gap:6px;font-size:.88rem;color:#fff;opacity:.85;text-decoration:none;margin-bottom:26px}
 .back:hover{opacity:1;text-decoration:underline}
-main p{max-width:68ch}
-main p+p{margin-top:12px}
-.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.feature{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.feature h3{font-size:.98rem;font-weight:650;line-height:1.3;margin-bottom:5px}
-.feature p{font-size:.9rem;color:var(--muted)}
-.data{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
-      border-radius:10px;padding:16px 18px}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
-summary{font-weight:650;cursor:pointer}
-details p{margin-top:8px;color:var(--muted)}
-.req{color:var(--muted);font-size:.95rem}
-.req li{margin-left:20px}
-.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
-.mini{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);
-      border-radius:12px;padding:12px;color:inherit;text-decoration:none}
-.mini:hover{border-color:var(--brand)}
-.mini img{width:44px;height:44px;border-radius:10px;flex:none;background:var(--line)}
+.top{display:flex;gap:20px;align-items:center}
+.top img{width:96px;height:96px;border-radius:24px;flex:none;background:#fff;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+.apphero h1{font-size:clamp(1.8rem,3.8vw,2.7rem);font-weight:850;letter-spacing:-.03em;line-height:1.08}
+.apphero .tag{font-size:clamp(1.02rem,1.7vw,1.2rem);opacity:.92;margin-top:16px;max-width:46ch}
+.apphero .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font-size:.78rem;font-weight:650;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.16);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.heroshot{justify-self:center;line-height:0}
+.heroshot img{max-height:460px;width:auto;max-width:100%;border-radius:20px;
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.15);transform:rotate(2.5deg)}
+main{padding-top:8px}
+section.part{margin-top:64px}
+.intro p{font-size:1.08rem;max-width:68ch;color:var(--ink)}
+.intro p+p{margin-top:12px;color:var(--muted)}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;margin-top:22px}
+.shots img{height:440px;width:auto;border-radius:16px;scroll-snap-align:start;flex:none;
+  border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:24px}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.feature .n{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:.88rem;
+  color:var(--a);background:color-mix(in srgb,var(--a) 14%,transparent);margin-bottom:12px}
+.feature h3{font-size:1rem;font-weight:750;line-height:1.3;margin-bottom:6px}
+.feature p{font-size:.92rem;color:var(--muted)}
+.data{display:flex;gap:18px;align-items:flex-start;margin-top:22px;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+.data svg{flex:none;width:30px;height:30px;color:var(--a)}
+.data p{max-width:75ch}
+.faq{margin-top:22px;display:grid;gap:10px;max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+details[open]{border-color:color-mix(in srgb,var(--a) 40%,var(--line))}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--a);font-weight:800;font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:10px;color:var(--muted)}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:22px}
+.mini{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:12px;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+.mini:hover{transform:translateY(-2px);border-color:var(--muted)}
+.mini img{width:46px;height:46px;border-radius:12px;flex:none;background:var(--line)}
 .mini span{min-width:0}
-.mini b{display:block;font-size:.92rem;font-weight:650;line-height:1.3}
-.mini small{font-size:.8rem;color:var(--muted);line-height:1.4;display:-webkit-box;
-            -webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.all{margin-top:12px;font-size:.9rem}
-.all a{color:var(--brand)}
+.mini b{display:block;font-size:.93rem;font-weight:700;line-height:1.3}
+.mini small{font-size:.8rem;color:var(--muted);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;
+  -webkit-box-orient:vertical;overflow:hidden}
+.all{margin-top:14px;font-size:.92rem;font-weight:600}
+@media (max-width:880px){.apphin{grid-template-columns:1fr}.heroshot img{max-height:360px;transform:none}
+  .shots img{height:360px}}
+@media (max-width:480px){.top img{width:72px;height:72px;border-radius:18px}.shots img{height:300px}}
 </style>
 <script type="application/ld+json">
 [
@@ -88,8 +121,8 @@ details p{margin-top:8px;color:var(--muted)}
   "@type": "SoftwareApplication",
   "name": "Halto - App Blocker & Focus",
   "description": "Block distracting apps with focus sessions, schedules and a strict mode.",
-  "url": "https://logicgategames.github.io/halto/",
-  "image": "https://logicgategames.github.io/icons/halto.png",
+  "url": "https://logicgategames.app/halto/",
+  "image": "https://logicgategames.app/icons/halto.png",
   "operatingSystem": "Android 8.0 or later",
   "applicationCategory": "ProductivityApplication",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.logicgategames.halto",
@@ -106,8 +139,14 @@ details p{margin-top:8px;color:var(--muted)}
   "publisher": {
    "@type": "Organization",
    "name": "LogicGateGames LLC",
-   "url": "https://logicgategames.github.io"
-  }
+   "url": "https://logicgategames.app"
+  },
+  "screenshot": [
+   "https://logicgategames.app/shots/halto/1.webp",
+   "https://logicgategames.app/shots/halto/2.webp",
+   "https://logicgategames.app/shots/halto/3.webp",
+   "https://logicgategames.app/shots/halto/4.webp"
+  ]
  },
  {
   "@context": "https://schema.org",
@@ -182,68 +221,94 @@ details p{margin-top:8px;color:var(--muted)}
 ]
 </script>
 </head>
-<body>
-<header><div class="wrap">
-  <a class="back" href="/">&larr; All LogicGateGames apps</a>
-  <div class="top">
-    <img src="/icons/halto.png" alt="Halto - App Blocker &amp; Focus icon" width="72" height="72">
-    <div><h1>Halto - App Blocker &amp; Focus</h1><p>Block distracting apps with focus sessions, schedules and a strict mode.</p></div>
+<body style="--a:#747065">
+<nav class="nav"><div class="wrap navin">
+  <a class="brand" href="/"><span class="dot"></span>LogicGateGames</a>
+  <div class="links"><a href="/#apps">Apps</a><a href="/#games">Games</a><a class="hide" href="#contact">Contact</a></div>
+</div></nav>
+<header class="apphero"><div class="wrap apphin">
+  <div>
+    <a class="back" href="/">&larr; All LogicGateGames apps</a>
+    <div class="top">
+      <img src="/icons/halto.png" alt="Halto - App Blocker &amp; Focus icon" width="96" height="96">
+      <h1>Halto - App Blocker &amp; Focus</h1>
+    </div>
+    <p class="tag">Block distracting apps with focus sessions, schedules and a strict mode.</p>
+    <div class="cta"><a class="badge" href="https://play.google.com/store/apps/details?id=com.logicgategames.halto"><img src="/assets/google-play-badge.png"
+       alt="Get Halto - App Blocker &amp; Focus on Google Play" width="144" height="56"></a></div>
+    <div class="chips"><span class="chip">Android 8.0 or later</span><span class="chip">Phones and tablets</span></div>
   </div>
-  <a class="badge" href="https://play.google.com/store/apps/details?id=com.logicgategames.halto"><img src="/assets/google-play-badge.png"
-     alt="Get Halto - App Blocker &amp; Focus on Google Play" width="180" height="70"></a>
+  <div class="heroshot"><img src="/shots/halto/1.webp" alt="Halto - App Blocker &amp; Focus screenshot"></div>
 </div></header>
-<main>
-  <p>Halto is an app blocker and focus app for Android. Start a focus session, or set a schedule, and when you open an app you chose to block, Halto covers it with a block screen that shows how much time is left.</p>
-  <p>Halto blocks apps, not websites. It needs two permissions you grant in Android settings, Usage Access and Display over other apps. A third, the Accessibility service, is optional and makes blocking faster on some phones. What each one is used for is explained below.</p>
+<main class="wrap">
+  <section class="part intro">
+    <p>Halto is an app blocker and focus app for Android. Start a focus session, or set a schedule, and when you open an app you chose to block, Halto covers it with a block screen that shows how much time is left.</p>
+    <p>Halto blocks apps, not websites. It needs two permissions you grant in Android settings, Usage Access and Display over other apps. A third, the Accessibility service, is optional and makes blocking faster on some phones. What each one is used for is explained below.</p>
+  </section>
+  <section class="part">
+    <h2 class="sec">Screenshots</h2>
+    <div class="shots">
+      <img src="/shots/halto/1.webp" alt="Halto - App Blocker &amp; Focus screenshot 1" width="562" height="1000" loading="lazy">
+      <img src="/shots/halto/2.webp" alt="Halto - App Blocker &amp; Focus screenshot 2" width="562" height="1000" loading="lazy">
+      <img src="/shots/halto/3.webp" alt="Halto - App Blocker &amp; Focus screenshot 3" width="562" height="1000" loading="lazy">
+      <img src="/shots/halto/4.webp" alt="Halto - App Blocker &amp; Focus screenshot 4" width="562" height="1000" loading="lazy">
+    </div>
+  </section>
+  <section class="part">
+    <h2 class="sec">What it does</h2>
+    <div class="features">
+      <div class="feature"><div class="n">1</div><h3>Focus sessions that block at once</h3><p>Pick a length, pick what to block (social apps, streaming, games, all apps, or apps you choose), and start. Opening a blocked app brings up the block screen with a countdown and a Back to work button.</p></div>
+      <div class="feature"><div class="n">2</div><h3>Recurring schedules</h3><p>Set start and end times for chosen days of the week, including overnight windows such as 10 PM to 7 AM. Quick presets and a Bedtime mode are built in. Schedules start on their own, with the app closed.</p></div>
+      <div class="feature"><div class="n">3</div><h3>Strict mode</h3><p>Removes the End session button from the block screen. Stopping early means opening Halto, typing a confirmation phrase and waiting out a countdown; the Quick Settings tile only opens the app. It cannot be switched off during a session.</p></div>
+      <div class="feature"><div class="n">4</div><h3>Intent mode</h3><p>Instead of a plain block, Halto asks how long you need the app and opens it for that many minutes. It is for moments when you want to use an app on purpose, not by habit.</p></div>
+      <div class="feature"><div class="n">5</div><h3>Accountability partner</h3><p>A friend or family member sets a secret PIN on your phone. The PIN is needed to change how many short timed accesses you get per day. Your partner&#x27;s name and the PIN hash stay on your phone.</p></div>
+      <div class="feature"><div class="n">6</div><h3>Daily time budgets per app</h3><p>Give an app a daily allowance in minutes. When today&#x27;s use reaches it, Halto blocks the app until midnight. This works whether or not a session is running, and needs the Accessibility service.</p></div>
+      <div class="feature"><div class="n">7</div><h3>Stats and streaks</h3><p>See focus time, completed sessions, which apps you tried to open most, screen time and your daily streak. Set a daily focus goal. Export your sessions as a CSV file.</p></div>
+      <div class="feature"><div class="n">8</div><h3>Always-allowed apps, tile and widget</h3><p>Choose apps that are never blocked. Start or stop a session from a Quick Settings tile or a home screen widget. Phone, Settings, clock and emergency apps are never blocked.</p></div>
+    </div>
+  </section>
 
-  <h2>What it does</h2>
-  <div class="features">
-    <div class="feature"><h3>Focus sessions that block at once</h3><p>Pick a length, pick what to block (social apps, streaming, games, all apps, or apps you choose), and start. Opening a blocked app brings up the block screen with a countdown and a Back to work button.</p></div>
-    <div class="feature"><h3>Recurring schedules</h3><p>Set start and end times for chosen days of the week, including overnight windows such as 10 PM to 7 AM. Quick presets and a Bedtime mode are built in. Schedules start on their own, with the app closed.</p></div>
-    <div class="feature"><h3>Strict mode</h3><p>Removes the End session button from the block screen. Stopping early means opening Halto, typing a confirmation phrase and waiting out a countdown; the Quick Settings tile only opens the app. It cannot be switched off during a session.</p></div>
-    <div class="feature"><h3>Intent mode</h3><p>Instead of a plain block, Halto asks how long you need the app and opens it for that many minutes. It is for moments when you want to use an app on purpose, not by habit.</p></div>
-    <div class="feature"><h3>Accountability partner</h3><p>A friend or family member sets a secret PIN on your phone. The PIN is needed to change how many short timed accesses you get per day. Your partner&#x27;s name and the PIN hash stay on your phone.</p></div>
-    <div class="feature"><h3>Daily time budgets per app</h3><p>Give an app a daily allowance in minutes. When today&#x27;s use reaches it, Halto blocks the app until midnight. This works whether or not a session is running, and needs the Accessibility service.</p></div>
-    <div class="feature"><h3>Stats and streaks</h3><p>See focus time, completed sessions, which apps you tried to open most, screen time and your daily streak. Set a daily focus goal. Export your sessions as a CSV file.</p></div>
-    <div class="feature"><h3>Always-allowed apps, tile and widget</h3><p>Choose apps that are never blocked. Start or stop a session from a Quick Settings tile or a home screen widget. Phone, Settings, clock and emergency apps are never blocked.</p></div>
-  </div>
+  <section class="part">
+    <h2 class="sec">Where your data lives</h2>
+    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Your focus sessions, schedules, stats, blocked-app choices and settings are stored on your phone. The app-usage information Halto reads through Usage Access and the Accessibility service is processed on your phone and is not uploaded. If the app crashes, it sends a crash report through Firebase Crashlytics with technical error details, the phone model, the Android version and the app version, never your blocked apps, sessions or partner details. Exports and backup files are saved only where you choose. Android&#x27;s cloud backup is turned off for the app. The privacy policy lists the third-party services Halto uses.</p></div>
+  </section>
 
-  <h2>Where your data lives</h2>
-  <p class="data">Your focus sessions, schedules, stats, blocked-app choices and settings are stored on your phone. The app-usage information Halto reads through Usage Access and the Accessibility service is processed on your phone and is not uploaded. If the app crashes, it sends a crash report through Firebase Crashlytics with technical error details, the phone model, the Android version and the app version, never your blocked apps, sessions or partner details. Exports and backup files are saved only where you choose. Android&#x27;s cloud backup is turned off for the app. The privacy policy lists the third-party services Halto uses.</p>
+  <section class="part">
+    <h2 class="sec">Questions</h2>
+    <div class="faq">
+      <details><summary>How does Halto block an app?</summary><p>While a session or schedule is running, Halto watches which app comes to the front. When it is one you chose to block, Halto shows a full-screen block screen over it with a timer. The Accessibility service makes this instant. Without it, Halto checks the open app about once a second.</p></details>
+      <details><summary>Why does Halto need Usage Access, Display over other apps and Accessibility?</summary><p>Usage Access lets Halto see which app is open and how long each app is used, for blocking, daily budgets and stats. Display over other apps lets it show the block screen on top of a blocked app. Accessibility is optional: it tells Halto instantly when an app opens, and is needed for daily app budgets.</p></details>
+      <details><summary>What can Halto&#x27;s Accessibility service see?</summary><p>Only the package name of the app whose window just came to the front, such as an app&#x27;s internal ID. The service is set up without permission to read window content, so it cannot read text, messages or passwords on your screen. Halto also uses it to press Home when it must send you out of a blocked app.</p></details>
+      <details><summary>Can I end a session early in Strict mode?</summary><p>Yes, but it takes effort. There is no End session button on the block screen. In the app you must type a confirmation phrase and wait out a countdown. Strict mode cannot be switched off while a session runs. If you set up an accountability partner, their short timed accesses still work.</p></details>
+      <details><summary>Can I uninstall Halto or turn off its permissions during a block?</summary><p>Yes. Halto does not lock you in. Android Settings is never blocked, so you can remove a permission, switch off Accessibility, force-stop or uninstall Halto at any time, even in Strict mode. Switching off or deleting a running schedule also ends its block. If a permission goes, Halto posts a notice that blocking has stopped.</p></details>
+      <details><summary>Does Halto block websites?</summary><p>No. Halto blocks apps. It does not see web addresses or page content. Browsers are left alone by the built-in categories, including All apps. If you pick a browser by name in Custom apps, Halto blocks that whole browser app while the session runs.</p></details>
+      <details><summary>Do blocks and schedules still work after I restart my phone?</summary><p>Yes. After a restart, an app update or a clock or time zone change, Halto sets its schedule alarms again, and a manual session that is still running resumes for its remaining time. If you deny the Alarms and reminders permission, schedules still run but start less precisely.</p></details>
+      <details><summary>Does Halto use a lot of battery, and does it work on tablets?</summary><p>While a session or schedule runs, Halto keeps a notification and checks the open app. With Accessibility on, that check is a slow safety net. Some phones stop background apps, so allow unrestricted battery use if blocking stops. Yes on tablets: phones stay in portrait, tablets can rotate.</p></details>
+    </div>
+  </section>
 
-  <h2>Questions</h2>
-  <details><summary>How does Halto block an app?</summary><p>While a session or schedule is running, Halto watches which app comes to the front. When it is one you chose to block, Halto shows a full-screen block screen over it with a timer. The Accessibility service makes this instant. Without it, Halto checks the open app about once a second.</p></details>
-  <details><summary>Why does Halto need Usage Access, Display over other apps and Accessibility?</summary><p>Usage Access lets Halto see which app is open and how long each app is used, for blocking, daily budgets and stats. Display over other apps lets it show the block screen on top of a blocked app. Accessibility is optional: it tells Halto instantly when an app opens, and is needed for daily app budgets.</p></details>
-  <details><summary>What can Halto&#x27;s Accessibility service see?</summary><p>Only the package name of the app whose window just came to the front, such as an app&#x27;s internal ID. The service is set up without permission to read window content, so it cannot read text, messages or passwords on your screen. Halto also uses it to press Home when it must send you out of a blocked app.</p></details>
-  <details><summary>Can I end a session early in Strict mode?</summary><p>Yes, but it takes effort. There is no End session button on the block screen. In the app you must type a confirmation phrase and wait out a countdown. Strict mode cannot be switched off while a session runs. If you set up an accountability partner, their short timed accesses still work.</p></details>
-  <details><summary>Can I uninstall Halto or turn off its permissions during a block?</summary><p>Yes. Halto does not lock you in. Android Settings is never blocked, so you can remove a permission, switch off Accessibility, force-stop or uninstall Halto at any time, even in Strict mode. Switching off or deleting a running schedule also ends its block. If a permission goes, Halto posts a notice that blocking has stopped.</p></details>
-  <details><summary>Does Halto block websites?</summary><p>No. Halto blocks apps. It does not see web addresses or page content. Browsers are left alone by the built-in categories, including All apps. If you pick a browser by name in Custom apps, Halto blocks that whole browser app while the session runs.</p></details>
-  <details><summary>Do blocks and schedules still work after I restart my phone?</summary><p>Yes. After a restart, an app update or a clock or time zone change, Halto sets its schedule alarms again, and a manual session that is still running resumes for its remaining time. If you deny the Alarms and reminders permission, schedules still run but start less precisely.</p></details>
-  <details><summary>Does Halto use a lot of battery, and does it work on tablets?</summary><p>While a session or schedule runs, Halto keeps a notification and checks the open app. With Accessibility on, that check is a slow safety net. Some phones stop background apps, so allow unrestricted battery use if blocking stops. Yes on tablets: phones stay in portrait, tablets can rotate.</p></details>
+  <section class="part">
+    <h2 class="sec">More from LogicGateGames</h2>
+    <div class="more">
+    <a class="mini" href="/fotolok/"><img src="/icons/fotolok.png" alt="" width="46" height="46" loading="lazy"><span><b>Fotolok</b><small>A photo vault that opens from behind a working calculator.</small></span></a>
+    <a class="mini" href="/quinotes/"><img src="/icons/quinotes.png" alt="" width="46" height="46" loading="lazy"><span><b>QuiNotes</b><small>Notes and checklists, with search that reads the text inside your images.</small></span></a>
+    <a class="mini" href="/theca/"><img src="/icons/theca.png" alt="" width="46" height="46" loading="lazy"><span><b>Theca</b><small>A file manager, a cleaner and an encrypted vault in one app.</small></span></a>
+    <a class="mini" href="/diurna/"><img src="/icons/diurna.png" alt="" width="46" height="46" loading="lazy"><span><b>Diurna</b><small>A planner and journal you can restyle to suit how you think.</small></span></a>
+    <a class="mini" href="/permitto/"><img src="/icons/permitto.png" alt="" width="46" height="46" loading="lazy"><span><b>Permitto</b><small>Practice for the US learner&#x27;s permit test, for all 50 states and DC, in English and Spanish.</small></span></a>
+    <a class="mini" href="/wakem/"><img src="/icons/wakem.png" alt="" width="46" height="46" loading="lazy"><span><b>WAKEM</b><small>An alarm that stays on until you finish the task you set it.</small></span></a>
+    </div>
+    <p class="all"><a href="/">See all 26 apps and games &rarr;</a></p>
+  </section>
 
-  <h2>Requirements</h2>
-  <ul class="req">
-    <li>Android 8.0 or later</li>
-    <li>Phones and tablets</li>
-  </ul>
-
-  <h2>More from LogicGateGames</h2>
-  <div class="more">
-    <a class="mini" href="/fotolok/"><img src="/icons/fotolok.png" alt="" width="44" height="44" loading="lazy"><span><b>Fotolok</b><small>A photo vault that opens from behind a working calculator.</small></span></a>
-    <a class="mini" href="/quinotes/"><img src="/icons/quinotes.png" alt="" width="44" height="44" loading="lazy"><span><b>QuiNotes</b><small>Notes and checklists, with search that reads the text inside your images.</small></span></a>
-    <a class="mini" href="/theca/"><img src="/icons/theca.png" alt="" width="44" height="44" loading="lazy"><span><b>Theca</b><small>A file manager, a cleaner and an encrypted vault in one app.</small></span></a>
-    <a class="mini" href="/diurna/"><img src="/icons/diurna.png" alt="" width="44" height="44" loading="lazy"><span><b>Diurna</b><small>A planner and journal you can restyle to suit how you think.</small></span></a>
-    <a class="mini" href="/permitto/"><img src="/icons/permitto.png" alt="" width="44" height="44" loading="lazy"><span><b>Permitto</b><small>Practice for the US learner&#x27;s permit test, for all 50 states and DC, in English and Spanish.</small></span></a>
-    <a class="mini" href="/wakem/"><img src="/icons/wakem.png" alt="" width="44" height="44" loading="lazy"><span><b>WAKEM</b><small>An alarm that stays on until you finish the task you set it.</small></span></a>
-  </div>
-  <p class="all"><a href="/">See all 26 apps and games &rarr;</a></p>
-
-  <div class="contact">
-    <p><a href="/halto/privacy/">Privacy policy</a> &middot; <a href="/halto/terms/">Terms</a>.
-       Questions, bugs and feature requests go to <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a> &mdash; it is
-       read by the person who wrote the app.</p>
+  <div class="contact" id="contact">
+    <div><h2>Questions or ideas?</h2>
+      <p><a href="/halto/privacy/">Privacy policy</a> &middot; <a href="/halto/terms/">Terms</a>. Questions, bugs and feature requests go to <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a> &mdash; it is read by the person who wrote the app.</p></div>
+    <a class="btn" href="mailto:logicgategames@gmail.com">Email us</a>
   </div>
 </main>
-<footer>&copy; 2026 LogicGateGames LLC</footer>
+<footer><div class="wrap foot">
+  <span>&copy; 2026 LogicGateGames LLC</span>
+  <span><a href="https://play.google.com/store/apps/developer?id=LogicGateGames+LLC">LogicGateGames on Google Play</a> &middot; <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a></span>
+</div></footer>
 </body>
 </html>
