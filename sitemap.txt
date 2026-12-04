@@ -53,8 +53,8 @@ https://logicgategames.app/formo/privacy/
 https://logicgategames.app/formo/terms/
 https://logicgategames.app/sigla/privacy/
 https://logicgategames.app/sigla/terms/
-https://logicgategames.app/scrivox/privacy.html
-https://logicgategames.app/scrivox/terms.html
+https://logicgategames.app/scrivox/privacy
+https://logicgategames.app/scrivox/terms
 https://logicgategames.app/setlisto/privacy/
 https://logicgategames.app/setlisto/terms/
 https://logicgategames.app/oratio/privacy/

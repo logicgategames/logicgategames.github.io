@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page not found &mdash; LogicGateGames</title>
+<meta name="description" content="This page does not exist.">
+<meta name="theme-color" content="#2E6B52">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="LogicGateGames">
+<meta property="og:description" content="Android apps and games.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://logicgategames.app/">
+<meta property="og:image" content="https://logicgategames.app/icons/folio.png">
+<link rel="icon" href="/icons/folio.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f6f7f5;--card:#fff;--ink:#16201b;--muted:#59645e;--line:#e3e8e4;--brand:#2E6B52;--brand2:#1f4f3c;
+  --soft:#edf3ef;--shadow:0 1px 2px rgba(16,32,24,.05),0 8px 24px -12px rgba(16,32,24,.18);--r:18px}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1311;--card:#171c19;--ink:#e9eeeb;--muted:#9ba69f;--line:#27302b;--brand:#4fa382;--brand2:#2E6B52;
+    --soft:#18221d;--shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -14px rgba(0,0,0,.7)}
+}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:72px}
+body{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+img{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);
+  backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:1.08rem;
+  color:var(--ink);text-decoration:none}
+.dot{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#3d8a6a,#1f4f3c);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+.links{display:flex;gap:22px}
+.links a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:550}
+.links a:hover{color:var(--ink)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;letter-spacing:-.025em;line-height:1.2}
+.secsub{color:var(--muted);margin-top:6px}
+.count{display:inline-block;margin-left:10px;font-size:.8rem;font-weight:700;vertical-align:middle;
+  color:var(--brand);background:var(--soft);border-radius:99px;padding:3px 10px;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:6px;font-weight:650;font-size:.88rem;text-decoration:none;
+  border-radius:99px;padding:8px 15px;background:var(--a,var(--brand));color:#fff;transition:filter .15s}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--muted)}
+.badge{display:inline-block;line-height:0}
+.badge img{height:56px;width:auto}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.85rem}
+.foot{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:var(--muted)}
+.contact{margin:72px 0 56px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;
+  box-shadow:var(--shadow);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.contact h2{font-size:1.35rem;font-weight:800;letter-spacing:-.02em}
+.contact p{color:var(--muted);margin-top:4px;max-width:60ch}
+@media (max-width:560px){.links{gap:14px}.links a.hide{display:none}.contact{padding:24px}}
+
+.hero{position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1200px 500px at 85% -10%,#4fa382 0,transparent 60%),
+             radial-gradient(900px 500px at -10% 120%,#173d2e 0,transparent 60%),linear-gradient(135deg,#2E6B52,#1d4a38)}
+.heroin{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:76px 24px 84px}
+.hero h1{font-size:clamp(2.4rem,5.4vw,3.9rem);font-weight:850;letter-spacing:-.035em;line-height:1.02}
+.hero .lead{font-size:clamp(1.15rem,2vw,1.4rem);font-weight:600;opacity:.95;margin-top:12px}
+.hero .intro{opacity:.85;margin-top:16px;max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.cta .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
+.cta .btn.ghost:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;align-items:start;transform:rotate(-8deg) scale(1.06);
+  -webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent);mask-image:radial-gradient(closest-side,#000 70%,transparent)}
+.mosaic a{display:block;line-height:0;border-radius:22%;overflow:hidden;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);
+  transition:transform .2s}
+.mosaic a:hover{transform:translateY(-4px) scale(1.06)}
+.mosaic img{width:100%;height:auto;aspect-ratio:1}
+.mosaic a:nth-child(even){margin-top:22px}
+section.block{padding:72px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:28px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;
+  display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow);transition:transform .18s,border-color .18s}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;border-radius:var(--r) var(--r) 0 0;
+  background:var(--a);opacity:.9}
+.card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--a) 45%,var(--line))}
+.head{display:flex;gap:14px;align-items:center}
+.head img{width:60px;height:60px;border-radius:15px;flex:none;background:var(--line)}
+.card h3{font-size:1.08rem;font-weight:750;letter-spacing:-.01em;line-height:1.25}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.card .sub{font-size:.82rem;color:var(--a);font-weight:650;margin-top:2px;filter:saturate(1.1)}
+.card .blurb{font-size:.93rem;color:var(--muted);flex:1}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative;z-index:1}
+.actions .play{font-size:.84rem;font-weight:650;color:var(--ink);text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+.actions .play:hover{text-decoration:underline}
+.legal{font-size:.76rem;color:var(--muted);position:relative;z-index:1}
+.legal a{color:var(--muted);text-decoration:none}
+.legal a:hover{color:var(--ink);text-decoration:underline}
+.games{margin-top:84px;padding:72px 0 80px;color:#eef0ff;
+  background:radial-gradient(700px 360px at 90% 0,rgba(168,85,247,.35),transparent 70%),
+             radial-gradient(700px 360px at 0 100%,rgba(34,211,238,.25),transparent 70%),#0c0e1c}
+.games .secsub{color:#a8acd0}
+.games .count{background:rgba(255,255,255,.1);color:#c9b6ff}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:18px;margin-top:28px}
+.game{position:relative;background:#151830;border:1px solid #262a4d;border-radius:var(--r);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .18s,border-color .18s}
+.game:hover{transform:translateY(-3px);border-color:var(--a)}
+.game .shot{aspect-ratio:1;background:#1c2040;overflow:hidden}
+.game .shot img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.game .gb{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.game .head img{width:48px;height:48px;border-radius:12px}
+.game h3{font-size:1.02rem;font-weight:750}
+.game h3 a{color:#fff;text-decoration:none}
+.game h3 a::after{content:"";position:absolute;inset:0}
+.game p{font-size:.88rem;color:#a8acd0;flex:1}
+.game .actions .play{color:#fff}
+.game .legal,.game .legal a{color:#8a8fb8}
+@media (max-width:880px){.heroin{grid-template-columns:1fr;padding:56px 24px 40px}
+  .mosaic{grid-template-columns:repeat(7,1fr);gap:10px;transform:rotate(-6deg);margin:8px -40px 0}
+  .mosaic a:nth-child(n+22){display:none}}
+@media (max-width:420px){.grid{grid-template-columns:1fr}.mosaic{grid-template-columns:repeat(5,1fr)}
+  .mosaic a:nth-child(n+16){display:none}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap navin">
+  <a class="brand" href="/"><span class="dot"></span>LogicGateGames</a>
+  <div class="links"><a href="/#apps">Apps</a><a href="/#games">Games</a><a class="hide" href="#contact">Contact</a></div>
+</div></nav>
+<header class="hero"><div class="wrap heroin">
+  <div>
+    <h1>Page not found</h1>
+    <p class="intro">This page does not exist, or it has moved.</p>
+    <div class="cta"><a class="btn ghost" href="/">See all LogicGateGames apps and games</a></div>
+  </div>
+</div></header>
+<footer><div class="wrap foot">
+  <span>&copy; 2026 LogicGateGames LLC</span>
+  <span><a href="https://play.google.com/store/apps/developer?id=LogicGateGames+LLC">LogicGateGames on Google Play</a> &middot; <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a></span>
+</div></footer>
+</body>
+</html>
