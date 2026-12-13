@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - Fotolok for iPhone and iPad</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif; background: #f9f9f9; color: #222; line-height: 1.7; }
+header { background: #0B6B45; color: #fff; padding: 32px 24px; }
+header h1 { font-size: 1.6rem; font-weight: 700; }
+header p { font-size: 0.9rem; opacity: 0.85; margin-top: 4px; color: #fff; }
+main { max-width: 780px; margin: 0 auto; padding: 32px 24px 64px; }
+h2 { font-size: 1.1rem; font-weight: 700; color: #0B6B45; margin: 28px 0 8px; }
+p, li { font-size: 0.95rem; color: #444; }
+p + p { margin-top: 8px; }
+ul { padding-left: 20px; margin-top: 6px; }
+li { margin-bottom: 4px; }
+a { color: #0B6B45; }
+.highlight { background: #E8F8F0; border-left: 4px solid #2FD980; padding: 14px 18px; border-radius: 6px; margin: 0 0 20px; }
+footer { text-align: center; padding: 24px; font-size: 0.8rem; color: #aaa; }
+</style>
+</head>
+<body>
+<header><h1>Privacy Policy</h1><p>Fotolok: Photo Vault Lock for iPhone and iPad - LogicGateGames LLC</p></header>
+<main>
+<p style="font-size:0.85rem;color:#888;margin-bottom:24px">Last updated: December 12, 2026</p>
+<div class="highlight"><strong>In short:</strong> Fotolok keeps your vault on your iPhone or iPad. There is no account and no server of ours, and we never see, receive or store your photos or videos. The only data that leaves your device is technical diagnostics (crash reports and checks when the App starts), described in section 4; it never contains your photos, videos, PIN or anything from your vault.</div>
+<p>This Privacy Policy describes how LogicGateGames LLC handles information when you use Fotolok (the "App") on iPhone and iPad, a vault that encrypts the photos and videos you choose to hide. By using the App you agree to the practices described here.</p>
+<h2>1. Your Vault Never Leaves Your Device</h2>
+<p>Every photo and video you hide is encrypted and stored only on your iPhone or iPad. There is no account, no sign-in and no server of ours, so there is nowhere for your vault to be sent. The App uses the internet only for the App Store (the optional Fotolok purchase) and for the diagnostics of Firebase, built into it and described in section 4. Your photos and videos are part of none of them.</p>
+<h2>2. What Is Stored On Your Device</h2>
+<ul>
+<li><strong>Hidden photos and videos</strong> - encrypted with AES-256-GCM, together with their thumbnails. The encryption key is generated on your device and kept in the iOS Keychain as a this-device-only item: it is never synced to iCloud Keychain and never restored to another device.</li>
+<li><strong>Details of what you hide</strong> - each item's original file name, date and type, kept inside the encrypted vault index. For an item you have hidden, the App also remembers its identifier in Photos (inside the same encrypted index), so that unhiding does not add a second copy when the original is still there.</li>
+<li><strong>Your PIN</strong> - kept in the iOS Keychain only as a salted PBKDF2 hash, never as the PIN itself. We cannot recover it.</li>
+<li><strong>Your recovery word</strong> (optional) - kept the same way, never as the word itself. We cannot recover it.</li>
+<li><strong>A log of failed unlock attempts</strong> - the time and the number of digits tried. No photo is taken; the App does not use the camera.</li>
+<li><strong>App settings</strong> - such as the App's language and your choices for Face ID or Touch ID, the decoy vault, the calculator disguise, flip to lock and erase after 10 failed PINs, and whether you have the Fotolok purchase.</li>
+</ul>
+<p>The vault is excluded from iCloud and computer backups of your device, because it can be opened only with the key on this device; the encrypted backup file in section 3 is the way to move it. App settings may be included in your device's own backup, which Apple handles under its terms; they contain none of your photos. Deleting the App deletes the vault from your device.</p>
+<h2>3. Backups You Create</h2>
+<p>Fotolok lets you make an <strong>encrypted backup file</strong>, so you do not lose your photos if you delete the App or change devices. This file is:</p>
+<ul>
+<li>Encrypted with a passphrase <strong>you choose</strong> (separate from your PIN), including the names and details of the items inside.</li>
+<li>Saved where <strong>you pick</strong> in iOS's file picker, for example On My iPhone or iCloud Drive in the Files app.</li>
+</ul>
+<p>Fotolok never uploads this file and does not know where you saved it. If you keep it in a cloud service, that service's own privacy policy applies while it is stored there. Without the passphrase the file cannot be opened by anyone, including us.</p>
+<h2>4. Information Collected By The Services In The App</h2>
+<p>We do not collect your name, email address or phone number, we do not track you across apps or websites, and we do not sell personal information. The services built into the App:</p>
+<ul>
+<li><strong>Firebase Crashlytics</strong> (Google) - If the App crashes, or hits certain errors it recovers from, a report is sent so we can fix the problem. It contains the technical details of the error (its type and code and the stack trace, never an error message or a file name), the device model, iOS version, app version, the type of build and a random installation ID. Reports contain no name, email or advertising identifier, and never any photo, video, file name, PIN or vault detail. They are processed by Google and kept for up to 90 days.</li>
+<li><strong>Firebase Installations</strong> (Google) - Each time the App starts, whether or not it crashes, Firebase registers a random installation ID (not linked to you) and checks the crash-report settings with Google.</li>
+<li><strong>Firebase Sessions</strong> (Google, part of Crashlytics) - Each time the App starts, whether or not it crashes, it sends a session event: the random installation ID, a session ID, the device model, the iOS version and the app version. It never contains any photo, video, file name, PIN or vault detail.</li>
+<li><strong>App Store In-App Purchase</strong> - Handles the optional one-time Fotolok purchase. Apple tells the App whether your Apple Account has it. We never see your name, your Apple Account or your payment details.</li>
+</ul>
+<h2>5. Permissions</h2>
+<ul>
+<li><strong>Choosing photos</strong> - you choose what to hide in Apple's photo picker, which hands the App only the items you selected.</li>
+<li><strong>Photos library access</strong> - asked the first time you hide something. The App uses it for four things: to delete the originals of the items you hid, after their encrypted copies are saved (iOS always shows its own confirmation before anything is deleted, and you can keep the originals); to copy a Live Photo's motion; to keep each item's date and location for when you unhide it; and, when you unhide an item, to check whether its original is still in Photos, so no duplicate is made. If you allow only some photos, the App copies them into the vault and leaves the originals in Photos. The App never uploads your library.</li>
+<li><strong>Adding to Photos</strong> - when you unhide an item, the App writes it back to Photos as an ordinary, unencrypted photo or video.</li>
+<li><strong>Face ID or Touch ID</strong> - optional, to open the vault without typing your PIN. The check is done by iOS; the App only learns whether it succeeded and never sees your face or fingerprint data.</li>
+<li><strong>Motion</strong> - flip to lock (optional) reads whether the device is face-down, on the device only, while the vault is open.</li>
+</ul>
+<h2>6. Data Deletion</h2>
+<p>We hold none of your photos, videos or vault data on any server, so there is nothing of yours for us to delete. Crash reports are deleted automatically after 90 days. Items you delete inside the vault go to the App's recycle bin first, where they stay encrypted, and are removed permanently after 30 days or when you empty the bin. Deleting the App removes the vault from your device. If you saved a backup file elsewhere, delete that file separately.</p>
+<h2>7. Children</h2>
+<p>Fotolok is not directed at children under 13, and we do not knowingly collect information from them.</p>
+<h2>8. Changes To This Policy</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new "Last updated" date.</p>
+<h2>9. Contact</h2>
+<p>Questions about this policy: <a href="mailto:logicgategames@gmail.com">logicgategames@gmail.com</a></p>
+</main>
+<footer>&copy; 2026 LogicGateGames LLC</footer>
+</body>
+</html>
