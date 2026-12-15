@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fotolok: Photo Vault Lock &mdash; Hide photos and videos in an encrypted vault behind a calculator disguise.</title>
-<meta name="description" content="Fotolok is a private photo and video vault for Android. Every item you hide is encrypted with AES-256-GCM, not just renamed or moved, and the key is created on your phone and kept in the Android Keystore. There is no account and no cloud. Your photos and videos stay on your phone. The app can look">
+<meta name="description" content="Fotolok is a private photo and video vault. Every item you hide is encrypted with AES-256-GCM, not just renamed or moved, and the key is created on your device and stays there, in the system&#x27;s protected key storage. There is no account and no cloud. Your photos and videos stay on your device. The">
 <meta name="theme-color" content="#1e7e4c">
 <link rel="canonical" href="https://logicgategames.app/fotolok/">
 <meta property="og:title" content="Fotolok: Photo Vault Lock">
@@ -134,7 +134,7 @@ details p{margin-top:10px;color:var(--muted)}
    "Calculator disguise",
    "Decoy vault",
    "Recovery word for a forgotten PIN",
-   "Fingerprint",
+   "Fingerprint or Face ID",
    "Failed-attempt log",
    "Encrypted backup you control",
    "Locks itself"
@@ -160,7 +160,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "Is Fotolok real encryption or does it just hide photos?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "It is real encryption. Every photo and video is encrypted with AES-256-GCM before it is stored in the vault, and the app reads a file only after checking it has not been changed. Files are decrypted only when you open them, so copying them off the phone gives only encrypted data."
+     "text": "It is real encryption. Every photo and video is encrypted with AES-256-GCM before it is stored in the vault, and the app reads a file only after checking it has not been changed. Files are decrypted only when you open them, so copying them off the device gives only encrypted data."
     }
    },
    {
@@ -168,7 +168,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "Where is the encryption key stored? Is it based on my PIN?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "The key is a random AES-256 key generated on your phone and kept in the Android Keystore, where it cannot be exported. It is not made from your PIN. The PIN is what lets you into the app, and it is stored only as a salted hash, so Fotolok cannot show it to you."
+     "text": "The key is a random AES-256 key generated on your device. It is kept in the Android Keystore, or in the Keychain in the App Store version, and is never synced to another device. It is not made from your PIN. The PIN is what lets you into the app, and it is stored only as a salted hash, so Fotolok cannot show it to you."
     }
    },
    {
@@ -184,7 +184,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "What if I forget both my PIN and my recovery word?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Then the vault stays closed. There is no account, no reset and no back door, and the developer cannot open it. Clearing the app's data or uninstalling makes Fotolok usable again, but deletes the vault for good. Only an encrypted backup you made earlier, plus its passphrase, can bring the photos back."
+     "text": "Then the vault stays closed. There is no account, no reset and no back door, and the developer cannot open it. Deleting the app (or, on Android, clearing its data) makes Fotolok usable again, but deletes the vault for good. Only an encrypted backup you made earlier, plus its passphrase, can bring the photos back."
     }
    },
    {
@@ -192,7 +192,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "What happens to my photos if I uninstall Fotolok?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "They are deleted. The encryption key lives in the Android Keystore and goes with the app, so the encrypted files cannot be read afterward. If you want to keep them, make an encrypted backup first and restore it after reinstalling. Photos you unhid to your gallery stay there."
+     "text": "They are deleted together with the app, and we hold no copy. If you want to keep them, make an encrypted backup first and restore it after reinstalling. Photos you took back out of the vault stay in your photo library."
     }
    },
    {
@@ -200,7 +200,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "Can I back up my vault or move it to a new phone?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Yes. In Settings, create an encrypted backup. You choose a backup passphrase, separate from your PIN, and save the file wherever you like. Fotolok never uploads it. Restore it on the new phone with the same passphrase. The passphrase cannot be recovered if you lose it."
+     "text": "Yes. In Settings, create an encrypted backup. You choose a backup passphrase, separate from your PIN, and save the file wherever you like. Fotolok never uploads it. Restore it on the new device with the same passphrase. The passphrase cannot be recovered if you lose it."
     }
    },
    {
@@ -208,7 +208,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "Does the calculator disguise hide the app completely?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "No. The home screen icon becomes a working calculator, but Fotolok is still listed in Android Settings, in your phone's app search and in the Play Store. Android does not let an app hide fully. Fingerprint is not available while the disguise is on; you use the gesture and your PIN."
+     "text": "No. On Android the home screen icon becomes a working calculator, but Fotolok is still listed in Android Settings, in your phone's app search and in the Play Store. The App Store version keeps its own icon and name and only opens as a calculator. Fingerprint, Face ID and Touch ID are not available while the disguise is on; you use the gesture and your PIN."
     }
    },
    {
@@ -216,7 +216,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "Does Fotolok work on tablets?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Yes. Phones use portrait. Tablets and open foldables can rotate, and the screens keep a readable width on large displays."
+     "text": "Yes. Phones use portrait. iPads, Android tablets and open foldables can rotate, and the screens keep a readable width on large displays."
     }
    }
   ]
@@ -245,8 +245,8 @@ details p{margin-top:10px;color:var(--muted)}
 </div></header>
 <main class="wrap">
   <section class="part intro">
-    <p>Fotolok is a private photo and video vault for Android. Every item you hide is encrypted with AES-256-GCM, not just renamed or moved, and the key is created on your phone and kept in the Android Keystore.</p>
-    <p>There is no account and no cloud. Your photos and videos stay on your phone. The app can look like a working calculator, can open a decoy vault with a second PIN, and keeps a log of failed attempts to open it.</p>
+    <p>Fotolok is a private photo and video vault. Every item you hide is encrypted with AES-256-GCM, not just renamed or moved, and the key is created on your device and stays there, in the system&#x27;s protected key storage.</p>
+    <p>There is no account and no cloud. Your photos and videos stay on your device. The app can open as a working calculator, can open a decoy vault with a second PIN, and keeps a log of failed attempts to open it.</p>
   </section>
   <section class="part">
     <h2 class="sec">Screenshots</h2>
@@ -260,33 +260,33 @@ details p{margin-top:10px;color:var(--muted)}
   <section class="part">
     <h2 class="sec">What it does</h2>
     <div class="features">
-      <div class="feature"><div class="n">1</div><h3>Real AES-256-GCM encryption</h3><p>Each photo and video is encrypted before it is stored in the vault, and any change to the file is detected. The key is generated on your phone and cannot be exported from the Android Keystore.</p></div>
-      <div class="feature"><div class="n">2</div><h3>Calculator disguise</h3><p>Turn the app icon into a working calculator named Calculator. To open the vault, press and hold the calculator&#x27;s top bar, then enter your PIN.</p></div>
+      <div class="feature"><div class="n">1</div><h3>Real AES-256-GCM encryption</h3><p>Each photo and video is encrypted before it is stored in the vault, and any change to the file is detected. The key is generated on your device, kept in the Android Keystore or the Keychain, and never synced.</p></div>
+      <div class="feature"><div class="n">2</div><h3>Calculator disguise</h3><p>Let Fotolok open as a working calculator. On Android the app icon becomes a calculator too; the App Store version keeps its own icon. To open the vault, press and hold the calculator&#x27;s top bar, then enter your PIN.</p></div>
       <div class="feature"><div class="n">3</div><h3>Decoy vault</h3><p>Set a second PIN that opens a separate vault holding only the photos you choose to put there. If someone makes you open the app, enter the decoy PIN instead.</p></div>
       <div class="feature"><div class="n">4</div><h3>Recovery word for a forgotten PIN</h3><p>You can add a recovery word. If you forget your PIN, the word on the Forgot PIN screen lets you choose a new one and your photos stay. A wrong word counts as a wrong PIN.</p></div>
-      <div class="feature"><div class="n">5</div><h3>Fingerprint</h3><p>Fingerprint is optional and off until you switch it on. If a new fingerprint is added to the phone, Fotolok turns it off and asks for your PIN.</p></div>
+      <div class="feature"><div class="n">5</div><h3>Fingerprint or Face ID</h3><p>Optional and off until you switch it on: fingerprint on Android, Face ID or Touch ID in the App Store version. If a new fingerprint or face is added to the device, Fotolok turns it off and asks for your PIN.</p></div>
       <div class="feature"><div class="n">6</div><h3>Failed-attempt log</h3><p>See when someone tried to open your vault and failed, with the time and how many characters they typed. No photo is taken and the app has no camera permission.</p></div>
-      <div class="feature"><div class="n">7</div><h3>Encrypted backup you control</h3><p>Save an encrypted backup file with a passphrase you choose, anywhere you like through Android&#x27;s file picker. Restore it on a new phone or after reinstalling.</p></div>
-      <div class="feature"><div class="n">8</div><h3>Locks itself</h3><p>The vault locks when you leave the app for a while, or when you turn the phone face-down if you switch that on. Screenshots and screen recording are blocked inside the app. Repeated wrong PINs bring longer waits, and you can choose to erase the vault after too many.</p></div>
+      <div class="feature"><div class="n">7</div><h3>Encrypted backup you control</h3><p>Save an encrypted backup file with a passphrase you choose, anywhere you like through your device&#x27;s file picker. Restore it on a new device or after reinstalling.</p></div>
+      <div class="feature"><div class="n">8</div><h3>Locks itself</h3><p>The vault locks when you leave the app for a while, or when you turn the device face-down if you switch that on. Android blocks screenshots and screen recording inside the app; the App Store version covers the vault in the app switcher and while the screen is recorded or mirrored. Repeated wrong PINs bring longer waits, and you can choose to erase the vault after too many.</p></div>
     </div>
   </section>
 
   <section class="part">
     <h2 class="sec">Where your data lives</h2>
-    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Your hidden photos and videos are encrypted and stored in the app&#x27;s private storage on your phone. They are never uploaded. Your PIN and recovery word are stored only as salted hashes, and the app has no account. The only thing Fotolok sends is an automatic crash report if the app crashes, handled by Firebase Crashlytics. It holds technical error details and the phone model, never your photos, videos or PIN. Backup files are made only when you ask, and you choose where they go. Android&#x27;s automatic cloud backup is turned off for the app.</p></div>
+    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Your hidden photos and videos are encrypted and stored in the app&#x27;s private storage on your device. They are never uploaded. Your PIN and recovery word are stored only as salted hashes, and the app has no account. If the app crashes, it sends an automatic crash report, handled by Firebase Crashlytics, with technical error details and the device model. Each time it starts, the App Store version also sends a random installation ID, a session event (device model, system and app version) and a check of the crash-report settings. None of this ever contains your photos, videos or PIN. Backup files are made only when you ask, and you choose where they go. Android&#x27;s automatic cloud backup is turned off for the app, and the App Store version keeps the vault out of iCloud and computer backups.</p></div>
   </section>
 
   <section class="part">
     <h2 class="sec">Questions</h2>
     <div class="faq">
-      <details><summary>Is Fotolok real encryption or does it just hide photos?</summary><p>It is real encryption. Every photo and video is encrypted with AES-256-GCM before it is stored in the vault, and the app reads a file only after checking it has not been changed. Files are decrypted only when you open them, so copying them off the phone gives only encrypted data.</p></details>
-      <details><summary>Where is the encryption key stored? Is it based on my PIN?</summary><p>The key is a random AES-256 key generated on your phone and kept in the Android Keystore, where it cannot be exported. It is not made from your PIN. The PIN is what lets you into the app, and it is stored only as a salted hash, so Fotolok cannot show it to you.</p></details>
+      <details><summary>Is Fotolok real encryption or does it just hide photos?</summary><p>It is real encryption. Every photo and video is encrypted with AES-256-GCM before it is stored in the vault, and the app reads a file only after checking it has not been changed. Files are decrypted only when you open them, so copying them off the device gives only encrypted data.</p></details>
+      <details><summary>Where is the encryption key stored? Is it based on my PIN?</summary><p>The key is a random AES-256 key generated on your device. It is kept in the Android Keystore, or in the Keychain in the App Store version, and is never synced to another device. It is not made from your PIN. The PIN is what lets you into the app, and it is stored only as a salted hash, so Fotolok cannot show it to you.</p></details>
       <details><summary>What if I forget my PIN?</summary><p>If you added a recovery word, tap Forgot PIN on the lock screen, enter the word and choose a new PIN. Your photos stay. Without a recovery word, the PIN cannot be reset by you or by us, because we hold no copy of anything. You can keep trying, with waits after wrong tries.</p></details>
-      <details><summary>What if I forget both my PIN and my recovery word?</summary><p>Then the vault stays closed. There is no account, no reset and no back door, and the developer cannot open it. Clearing the app&#x27;s data or uninstalling makes Fotolok usable again, but deletes the vault for good. Only an encrypted backup you made earlier, plus its passphrase, can bring the photos back.</p></details>
-      <details><summary>What happens to my photos if I uninstall Fotolok?</summary><p>They are deleted. The encryption key lives in the Android Keystore and goes with the app, so the encrypted files cannot be read afterward. If you want to keep them, make an encrypted backup first and restore it after reinstalling. Photos you unhid to your gallery stay there.</p></details>
-      <details><summary>Can I back up my vault or move it to a new phone?</summary><p>Yes. In Settings, create an encrypted backup. You choose a backup passphrase, separate from your PIN, and save the file wherever you like. Fotolok never uploads it. Restore it on the new phone with the same passphrase. The passphrase cannot be recovered if you lose it.</p></details>
-      <details><summary>Does the calculator disguise hide the app completely?</summary><p>No. The home screen icon becomes a working calculator, but Fotolok is still listed in Android Settings, in your phone&#x27;s app search and in the Play Store. Android does not let an app hide fully. Fingerprint is not available while the disguise is on; you use the gesture and your PIN.</p></details>
-      <details><summary>Does Fotolok work on tablets?</summary><p>Yes. Phones use portrait. Tablets and open foldables can rotate, and the screens keep a readable width on large displays.</p></details>
+      <details><summary>What if I forget both my PIN and my recovery word?</summary><p>Then the vault stays closed. There is no account, no reset and no back door, and the developer cannot open it. Deleting the app (or, on Android, clearing its data) makes Fotolok usable again, but deletes the vault for good. Only an encrypted backup you made earlier, plus its passphrase, can bring the photos back.</p></details>
+      <details><summary>What happens to my photos if I uninstall Fotolok?</summary><p>They are deleted together with the app, and we hold no copy. If you want to keep them, make an encrypted backup first and restore it after reinstalling. Photos you took back out of the vault stay in your photo library.</p></details>
+      <details><summary>Can I back up my vault or move it to a new phone?</summary><p>Yes. In Settings, create an encrypted backup. You choose a backup passphrase, separate from your PIN, and save the file wherever you like. Fotolok never uploads it. Restore it on the new device with the same passphrase. The passphrase cannot be recovered if you lose it.</p></details>
+      <details><summary>Does the calculator disguise hide the app completely?</summary><p>No. On Android the home screen icon becomes a working calculator, but Fotolok is still listed in Android Settings, in your phone&#x27;s app search and in the Play Store. The App Store version keeps its own icon and name and only opens as a calculator. Fingerprint, Face ID and Touch ID are not available while the disguise is on; you use the gesture and your PIN.</p></details>
+      <details><summary>Does Fotolok work on tablets?</summary><p>Yes. Phones use portrait. iPads, Android tablets and open foldables can rotate, and the screens keep a readable width on large displays.</p></details>
     </div>
   </section>
 
