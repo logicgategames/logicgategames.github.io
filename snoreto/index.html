@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Snoreto: Snore Recorder &mdash; See when you snored, how long and how loud. Recordings never leave your phone.</title>
-<meta name="description" content="Snoreto is a snore recorder for Android phones and tablets. Put your phone near the bed, tap Start recording and go to sleep. In the morning you open a report that shows when you snored, for how long and how loud. There is no account. Your recordings, clips and notes stay on your phone. Snoreto">
+<meta name="description" content="Snoreto is a snore recorder for Android phones and tablets. Put your phone near the bed, tap Start recording and go to sleep. In the morning you open a report that shows when you snored, for how long and how loud. There is no account. Your recordings and clips stay on your phone. Snoreto">
 <meta name="theme-color" content="#1a1740">
 <link rel="canonical" href="https://logicgategames.app/snoreto/">
 <meta property="og:title" content="Snoreto: Snore Recorder">
@@ -168,7 +168,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "Do my snore recordings get uploaded?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "No. Recordings, clips and notes stay on your phone. There is no account and no server for them. The app uses the internet only for Google Play and for crash reports, and a crash report never contains your recordings."
+     "text": "No. Recordings and clips stay on your phone. There is no account and no server for them. The app uses the internet only for Google Play, for crash reports and, if you turn it on, for a backup to your own Google Drive. The backup holds the times, loudness, sounds, tags, notes and settings of your nights, never a recording."
     }
    },
    {
@@ -208,7 +208,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "What happens if I get a new phone or uninstall the app?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Uninstalling removes all your nights, clips and notes. There is no cloud copy. Before you switch phones, use Export in Settings to save one file, then use Import on the new phone."
+     "text": "Uninstalling removes all your nights, clips and notes from the phone. If you turned on automatic backup, a copy of your nights without the recordings is in your own Google Drive, and Snoreto can restore it on the new phone. To move the recordings too, use Export in Settings to save one file, then Import on the new phone."
     }
    },
    {
@@ -246,7 +246,7 @@ details p{margin-top:10px;color:var(--muted)}
 <main class="wrap">
   <section class="part intro">
     <p>Snoreto is a snore recorder for Android phones and tablets. Put your phone near the bed, tap Start recording and go to sleep. In the morning you open a report that shows when you snored, for how long and how loud.</p>
-    <p>There is no account. Your recordings, clips and notes stay on your phone. Snoreto records sounds for your own information. It is not a medical device and does not diagnose anything.</p>
+    <p>There is no account. Your recordings and clips stay on your phone. Snoreto records sounds for your own information. It is not a medical device and does not diagnose anything.</p>
   </section>
   <section class="part">
     <h2 class="sec">Screenshots</h2>
@@ -273,19 +273,19 @@ details p{margin-top:10px;color:var(--muted)}
 
   <section class="part">
     <h2 class="sec">Where your data lives</h2>
-    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Your recordings, clips, notes and settings stay on your phone, in the app&#x27;s private storage. There is no account, no sign-in and no upload, and Snoreto runs no server for your recordings. The sound is analyzed on the phone by the app&#x27;s own signal processing, with no AI model and no cloud service. The microphone is used only while you record. The app saves short clips of the sounds it finds, a record of the loudness for each second of the night, and your tags and notes. If you turn it on, it also keeps the whole night as audio. You can delete any night, and everything is removed when you uninstall the app. The app uses the internet only to talk to Google Play and to send an automatic crash report from Firebase Crashlytics if it crashes. A crash report holds technical details of the crash and the device, never your recordings. Android&#x27;s automatic cloud backup is turned off for the app, so use Export and Import to move to a new phone. When you share a clip, the app you pick receives it and that app&#x27;s own privacy policy applies.</p></div>
+    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Your recordings and clips stay on your phone, in the app&#x27;s private storage. There is no account with us, and Snoreto runs no server for your data. If you turn on automatic backup, a copy of your nights without the recordings goes to your own Google Drive. The sound is analyzed on the phone by the app&#x27;s own signal processing, with no AI model and no cloud service. The microphone is used only while you record. The app saves short clips of the sounds it finds, a record of the loudness for each second of the night, and your tags and notes. If you turn it on, it also keeps the whole night as audio. You can delete any night, and everything is removed when you uninstall the app. The app uses the internet only for that backup, to talk to Google Play and to send an automatic crash report from Firebase Crashlytics if it crashes. A crash report holds technical details of the crash and the device, never your recordings. Android&#x27;s automatic cloud backup is turned off for the app, so use Export and Import to move to a new phone. When you share a clip, the app you pick receives it and that app&#x27;s own privacy policy applies.</p></div>
   </section>
 
   <section class="part">
     <h2 class="sec">Questions</h2>
     <div class="faq">
       <details><summary>Does Snoreto diagnose sleep apnea or any medical condition?</summary><p>No. Snoreto records sounds for your own information. It is not a medical device and does not diagnose snoring, sleep apnea or any other condition. If you are worried about your snoring or your sleep, talk to a doctor.</p></details>
-      <details><summary>Do my snore recordings get uploaded?</summary><p>No. Recordings, clips and notes stay on your phone. There is no account and no server for them. The app uses the internet only for Google Play and for crash reports, and a crash report never contains your recordings.</p></details>
+      <details><summary>Do my snore recordings get uploaded?</summary><p>No. Recordings and clips stay on your phone. There is no account and no server for them. The app uses the internet only for Google Play, for crash reports and, if you turn it on, for a backup to your own Google Drive. The backup holds the times, loudness, sounds, tags, notes and settings of your nights, never a recording.</p></details>
       <details><summary>How does Snoreto tell snoring from other noise?</summary><p>It analyzes the sound on your phone with signal processing, not an AI model. It looks for a rhythmic run of snore-like sounds. Other sounds are marked apart from snoring. It can be wrong, so listen to the clips yourself.</p></details>
       <details><summary>Where should I put the phone, and will it last all night?</summary><p>Put it near the bed, screen down, within reach of your pillow, and plug it in. Recording continues with the screen off. Battery saving settings on some phones can stop a long recording, and Snoreto shows what to change.</p></details>
       <details><summary>Can I use Snoreto while white noise plays?</summary><p>Yes. Snoreto can play white, pink or brown noise. It does not count snores while the noise plays, and the timeline marks that stretch.</p></details>
       <details><summary>Can I see if something I tried reduced my snoring?</summary><p>You can tag nights, compare any two nights and see averages for nights with and without a tag. The numbers do not say what caused a difference. They only show what the app heard.</p></details>
-      <details><summary>What happens if I get a new phone or uninstall the app?</summary><p>Uninstalling removes all your nights, clips and notes. There is no cloud copy. Before you switch phones, use Export in Settings to save one file, then use Import on the new phone.</p></details>
+      <details><summary>What happens if I get a new phone or uninstall the app?</summary><p>Uninstalling removes all your nights, clips and notes from the phone. If you turned on automatic backup, a copy of your nights without the recordings is in your own Google Drive, and Snoreto can restore it on the new phone. To move the recordings too, use Export in Settings to save one file, then Import on the new phone.</p></details>
       <details><summary>What if another app uses the microphone during the night?</summary><p>Snoreto cannot hear anything while another app or a call has the microphone. The report notes the time range when nothing was heard, and Snoreto listens again when the microphone is available again.</p></details>
     </div>
   </section>
