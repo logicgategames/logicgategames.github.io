@@ -24,12 +24,12 @@ footer { text-align: center; padding: 24px; font-size: 0.8rem; color: #aaa; }
 <body>
 <header><h1>Privacy Policy</h1><p>Tabulo: Home Screen Widgets - LogicGateGames LLC</p></header>
 <main>
-<p style="font-size:0.85rem;color:#888;margin-bottom:24px">Last updated: November 2026</p>
+<p style="font-size:0.85rem;color:#888;margin-bottom:24px">Last updated: December 17, 2026</p>
 <p>This Privacy Policy describes how LogicGateGames LLC handles information when you use Tabulo (the "App"), a collection of home-screen widgets for Android, such as clocks, calendars, photos, contacts, shortcuts, notes, checklists and quotes. By using the App you agree to the practices described here.</p>
 
 <h2>1. Your Widgets Never Leave Your Phone</h2>
 <p>Everything you put in a widget - its design, colours and transparency, and anything you type, pick or add to it, such as notes, lists, quotes, photos and contacts - stays on your phone. There is no account, no sign-in and no cloud. We operate no servers for your data, so there is nowhere for it to be sent.</p>
-<p>The App uses the internet for three things only: to talk to Google Play about your "All designs" purchase, to ask Google Play to show its rating sheet, and to send a crash report if the App crashes. Nothing you put in a widget is part of any of them.</p>
+<p>The App uses the internet for three things only: to talk to Google Play about your "All designs" purchase, to ask Google Play to show its rating sheet, and to send technical diagnostics to Firebase (a random ID and basic device details at each start, and a crash report if the App crashes). Nothing you put in a widget is part of any of them.</p>
 <p>The App does not ask for your location. A sun-times widget works out sunrise and sunset on your phone from a list of cities built into the App; you choose the city, and nothing is looked up online.</p>
 
 <h2>2. Contacts</h2>
@@ -46,6 +46,7 @@ footer { text-align: center; padding: 24px; font-size: 0.8rem; color: #aaa; }
 <p>We do not collect your name, email address or phone number, and we do not sell personal information. The Google services built into the App do collect some data, and we list them here because having no server of our own is not an exemption:</p>
 <ul>
 <li><strong>Firebase Crashlytics</strong> - If the App crashes, or hits certain errors it recovers from, a report is sent so we can fix the problem. It contains the technical details of the error, the device model, Android version, app version, a random installation ID and which app installed Tabulo (for example Google Play). Reports contain no name, email or advertising ID, and nothing you put in a widget. Reports are kept for up to 90 days.</li>
+<li><strong>Firebase Installations and Firebase Sessions</strong> - Each time the App starts, whether or not it crashes, Firebase registers a random installation ID (not linked to you), checks the crash-report settings, and sends a session event: the installation ID, a session ID, the device model, the Android version and the app version. It contains nothing from your widgets.</li>
 <li><strong>Google Play Billing</strong> - Handles the one-time "All designs" purchase. Google tells the App whether you have it. To tag the purchase, the App sends Google a random installation ID, scrambled with a one-way hash; it is not your name or your account. We never see your card or payment details.</li>
 <li><strong>Google Play In-App Review</strong> - After you have set up a few widgets, the App may ask Google Play once to show its rating sheet. Your rating goes to Google Play; the App is not told whether or how you rated it.</li>
 </ul>

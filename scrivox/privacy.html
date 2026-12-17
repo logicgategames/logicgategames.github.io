@@ -45,11 +45,11 @@
 <header>
   <div class="app-name">Scrivox</div>
   <h1>Privacy Policy</h1>
-  <p>Last updated: November 2026 &nbsp;·&nbsp; LogicGateGames LLC</p>
+  <p>Last updated: December 17, 2026 &nbsp;·&nbsp; LogicGateGames LLC</p>
 </header>
 <main>
   <div class="highlight-box">
-    <p><span>Your voice never leaves your device.</span> Scrivox processes all audio locally using on-device AI models. No recordings or transcripts are ever sent to our servers or any third party, unless you choose to share or export them yourself. The ad, download and crash-report services described below receive limited technical data such as your IP address, device details and, for ads, your advertising ID. If the app crashes, a technical crash report is sent so we can fix it; it never contains your audio or transcripts.</p>
+    <p><span>Your voice never leaves your device.</span> Scrivox processes all audio locally using on-device AI models. No recordings or transcripts are ever sent to our servers or any third party, unless you choose to share or export them yourself. The ad, download and crash-report services described below receive limited technical data such as your IP address, device details and, for ads, your advertising ID. The app sends technical diagnostics to Firebase: a random ID and basic device details at each start, and a crash report if it crashes. They never contain your audio or transcripts.</p>
   </div>
   <section>
     <h2><span class="num">1</span> Who We Are</h2>
@@ -67,11 +67,13 @@
           <tr><td><strong>Purchase receipts</strong></td><td>Google Play (not us)</td><td><span class="badge badge-blue">Google only</span></td></tr>
           <tr><td><strong>Ad identifiers</strong> (free tier)</td><td>Google AdMob</td><td><span class="badge badge-blue">Google only</span></td></tr>
           <tr><td><strong>Crash reports</strong> (if the app crashes)</td><td>Firebase Crashlytics, up to 90 days</td><td><span class="badge badge-blue">Google only</span></td></tr>
+          <tr><td><strong>Random ID and basic device details</strong> (each start)</td><td>Firebase</td><td><span class="badge badge-blue">Google only</span></td></tr>
         </tbody>
       </table>
     </div>
     <p>We do not operate servers that receive your recordings or transcripts. All AI models run entirely on your device.</p>
     <p><strong>Firebase Crashlytics</strong> — If the app crashes, Crashlytics sends a crash report so we can fix the problem. A report contains the error's technical details (stack trace), device model, Android version, app version, and a random Crashlytics installation ID, plus the type of build and the name of the app store the app was installed from. It never includes your content, such as your recordings or transcripts, and it contains no name, email or advertising ID. Reports are processed by Google and kept for up to 90 days. We do not sell or share them.</p>
+    <p><strong>Firebase Installations and Firebase Sessions</strong> — Each time the app starts, whether or not it crashes, Firebase registers a random installation ID (not linked to you), checks the crash-report settings, and sends a session event: the installation ID, a session ID, the device model, the Android version and the app version. It contains nothing from your recordings or transcripts.</p>
   </section>
   <section>
     <h2><span class="num">3</span> On-Device AI Models</h2>

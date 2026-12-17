@@ -16,10 +16,10 @@
 </head>
 <body>
 <h1>Privacy Policy — Fotolok</h1>
-<p class="updated">Last updated: November 2026 · LogicGateGames LLC</p>
+<p class="updated">Last updated: December 17, 2026 · LogicGateGames LLC</p>
 
 <div class="highlight">
-<strong>In short:</strong> Fotolok keeps your vault on your device. There are no accounts, no cloud, and no analytics. We never see, receive, or store your photos or videos. If the app crashes, a technical crash report is sent so we can fix it; it never contains your photos, videos, PIN or anything from your vault.
+<strong>In short:</strong> Fotolok keeps your vault on your device. There are no accounts, no cloud, and no analytics. We never see, receive, or store your photos or videos. The app sends technical diagnostics to Firebase: a random ID and basic device details at each start, and a crash report if it crashes. They never contain your photos, videos, PIN or anything from your vault.
 </div>
 
 <h2>1. Data We Do NOT Collect</h2>
@@ -54,20 +54,21 @@
 <ul>
 <li><strong>Photos and videos</strong> — on Android 13 and later, Fotolok uses Android's system photo picker, so you choose which items to move into the vault and the app requests no photo or video permission. On Android 12 and earlier it asks for access to your photos and videos to show its own gallery, and on Android 9 and earlier also for permission to delete the originals. Where it has that access (Android 10 to 12), it also uses the "Access media location" permission so a hidden photo keeps its location details; they stay inside the encrypted copy and never leave your phone. Selected items are encrypted on your device. Once the encrypted copies are saved, Fotolok asks Android to delete the originals from your gallery; on Android 11 and later, Android shows its own confirmation first. Items that live only in a cloud photo library are copied into the vault and their originals stay in that library. If you choose <em>Unhide to gallery</em>, an ordinary, unencrypted copy of that item is written back to your device's shared photo storage.</li>
 <li><strong>Fingerprint / biometric</strong> — optional, to unlock the vault without typing your PIN. Biometric data is handled entirely by Android and never seen by the app.</li>
-<li><strong>Internet</strong> — Fotolok's own features never use the network and never upload your photos or videos. The permission is added by Google Play Billing and Firebase Crashlytics, which sends a crash report when the app crashes. In-App Review is handled by the Google Play Store app on your device.</li>
+<li><strong>Internet</strong> — Fotolok's own features never use the network and never upload your photos or videos. The permission is added by Google Play Billing and Firebase, which receives a random ID and basic device details at each start, and a crash report when the app crashes. In-App Review is handled by the Google Play Store app on your device.</li>
 </ul>
 
 <h2>5. Purchases</h2>
 <p>Fotolok offers an optional in-app purchase that unlocks additional capacity. Payments are processed entirely by <strong>Google Play</strong>. We never receive your card or payment details. Google's handling of the transaction is governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 
 <h2>6. Third-Party Services</h2>
-<p>Fotolok uses Google Play Billing and Google Play In-App Review, both provided through the Google Play Store app on your device, and Firebase Crashlytics for crash reports. It uses no analytics services.</p>
+<p>Fotolok uses Google Play Billing and Google Play In-App Review, both provided through the Google Play Store app on your device, and Firebase for crash reports and technical diagnostics. It uses no analytics services.</p>
 <ul>
 <li><strong>Firebase Crashlytics</strong> — If the app crashes, Crashlytics sends a crash report so we can fix the problem. A report contains the error's technical details (stack trace), device model, Android version, app version, the type of build and the name of the app store it was installed from, and a random Crashlytics installation ID. It never includes your content, such as your photos and videos, and it contains no name, email or advertising ID. Reports are processed by Google and kept for up to 90 days. We do not sell or share them.</li>
+<li><strong>Firebase Installations and Firebase Sessions</strong> — Each time the app starts, whether or not it crashes, Firebase registers a random installation ID (not linked to you), checks the crash-report settings, and sends a session event: the installation ID, a session ID, the device model, the Android version and the app version. It contains nothing from your photos, videos or vault.</li>
 </ul>
 
 <h2>7. Data Deletion</h2>
-<p>We hold none of your photos, videos or vault data on any server, so there is nothing of yours for us to delete. The only data we receive is a crash report if the app crashes, and crash reports are deleted automatically after 90 days. Items you delete inside the vault go to the in-app recycle bin first, where they stay encrypted, and are removed permanently after 30 days or when you empty the bin. Uninstalling Fotolok removes all vault data from your device. If you have saved a backup file elsewhere, delete that file separately.</p>
+<p>We hold none of your photos, videos or vault data on any server, so there is nothing of yours for us to delete. The only data we receive is the technical data from Firebase described above, and crash reports are deleted automatically after 90 days. Items you delete inside the vault go to the in-app recycle bin first, where they stay encrypted, and are removed permanently after 30 days or when you empty the bin. Uninstalling Fotolok removes all vault data from your device. If you have saved a backup file elsewhere, delete that file separately.</p>
 
 <h2>8. Children</h2>
 <p>Fotolok is not directed at children and does not knowingly collect personal data from children.</p>
