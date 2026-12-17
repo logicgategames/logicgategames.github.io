@@ -208,7 +208,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "Is anything uploaded?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "No photo, video, thumbnail, file name or image fingerprint leaves your phone, and there is no account or server for them to go to. The only thing Cerno sends about itself is a crash report if the app crashes. It holds technical details, never your media."
+     "text": "No photo, video, thumbnail, file name or image fingerprint leaves your phone, and there is no account or server for them to go to. The only things Cerno sends about itself are a random ID and basic device details at each start, and a crash report if the app crashes. They hold technical details, never your media."
     }
    },
    {
@@ -273,7 +273,7 @@ details p{margin-top:10px;color:var(--muted)}
 
   <section class="part">
     <h2 class="sec">Where your data lives</h2>
-    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Your photos and videos stay on your phone. Cerno reads your library, groups it and compares photos for lookalikes on the device. No photo, video, thumbnail, file name or image fingerprint is ever uploaded. There is no account, no sign-in and no analytics service. Cerno keeps a small private index on your phone, made of media IDs, sizes, dates, folder names and image fingerprints, and it is left out of Android&#x27;s backups and deleted when you uninstall. If the app crashes, it sends a crash report through Firebase Crashlytics with technical error details, the phone model and the Android version, never your media. Cerno also uses Google services for functions unrelated to your photos; the privacy policy lists what they collect. Cerno prepares your piles in the background from time to time. That work only reads and never deletes or moves anything.</p></div>
+    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Your photos and videos stay on your phone. Cerno reads your library, groups it and compares photos for lookalikes on the device. No photo, video, thumbnail, file name or image fingerprint is ever uploaded. There is no account, no sign-in and no analytics service. Cerno keeps a small private index on your phone, made of media IDs, sizes, dates, folder names and image fingerprints, and it is left out of Android&#x27;s backups and deleted when you uninstall. If the app crashes, it sends a crash report through Firebase Crashlytics with technical error details, the phone model and the Android version, never your media. Each time the app starts, Firebase also gets a random ID and basic device details. Cerno also uses Google services for functions unrelated to your photos; the privacy policy lists what they collect. Cerno prepares your piles in the background from time to time. That work only reads and never deletes or moves anything.</p></div>
   </section>
 
   <section class="part">
@@ -285,7 +285,7 @@ details p{margin-top:10px;color:var(--muted)}
       <details><summary>Does Cerno find duplicate or similar photos?</summary><p>Yes. It compares small numeric fingerprints of your photos on the phone, groups near-identical shots such as bursts, and marks the sharpest as the one to keep. The rest are only offered; you choose what to trash. This works on photos, not videos.</p></details>
       <details><summary>Does it work with videos and screenshots?</summary><p>Yes. Screenshots get their own pile. Videos can be reviewed largest first and played before you decide. Clips and photos received through WhatsApp and Telegram have their own piles. Photos and videos from the past week, and your favorites, are never offered.</p></details>
       <details><summary>Which permissions does Cerno need, and why?</summary><p>Access to your photos and videos, so it can list them and move the ones you choose to the trash. If you share only some items, Cerno works with just those. It does not ask for photo location data or all-files access. Skipping Android&#x27;s confirmation on each cleanup is optional.</p></details>
-      <details><summary>Is anything uploaded?</summary><p>No photo, video, thumbnail, file name or image fingerprint leaves your phone, and there is no account or server for them to go to. The only thing Cerno sends about itself is a crash report if the app crashes. It holds technical details, never your media.</p></details>
+      <details><summary>Is anything uploaded?</summary><p>No photo, video, thumbnail, file name or image fingerprint leaves your phone, and there is no account or server for them to go to. The only things Cerno sends about itself are a random ID and basic device details at each start, and a crash report if the app crashes. They hold technical details, never your media.</p></details>
       <details><summary>Does Cerno work on tablets?</summary><p>Yes. Phones use portrait. Tablets and open foldables can rotate, and every screen keeps a readable width on large displays.</p></details>
     </div>
   </section>
