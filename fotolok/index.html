@@ -165,10 +165,10 @@ details p{margin-top:10px;color:var(--muted)}
    },
    {
     "@type": "Question",
-    "name": "Where is the encryption key stored? Is it based on my PIN?",
+    "name": "Can LogicGateGames open my photos or tell me my PIN?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "The key is a random AES-256 key generated on your device. It is kept in the Android Keystore, or in the Keychain in the App Store version, and is never synced to another device. It is not made from your PIN. The PIN is what lets you into the app, and it is stored only as a salted hash, so Fotolok cannot show it to you."
+     "text": "No. The encryption key stays on your device, and we never have it. We don't know your PIN either, and Fotolok cannot show it to you."
     }
    },
    {
@@ -260,8 +260,8 @@ details p{margin-top:10px;color:var(--muted)}
   <section class="part">
     <h2 class="sec">What it does</h2>
     <div class="features">
-      <div class="feature"><div class="n">1</div><h3>Real AES-256-GCM encryption</h3><p>Each photo and video is encrypted before it is stored in the vault, and any change to the file is detected. The key is generated on your device, kept in the Android Keystore or the Keychain, and never synced.</p></div>
-      <div class="feature"><div class="n">2</div><h3>Calculator disguise</h3><p>Let Fotolok open as a working calculator. On Android the app icon becomes a calculator too; the App Store version keeps its own icon. To open the vault, press and hold the calculator&#x27;s top bar, then enter your PIN.</p></div>
+      <div class="feature"><div class="n">1</div><h3>Real AES-256-GCM encryption</h3><p>Each photo and video is encrypted before it is stored in the vault, and any change to the file is detected. The key never leaves your device, and we never have it.</p></div>
+      <div class="feature"><div class="n">2</div><h3>Calculator disguise</h3><p>Let Fotolok open as a working calculator. On Android the app icon becomes a calculator too; the App Store version keeps its own icon. A secret step and your PIN open the vault. The app shows you the step when you turn the disguise on.</p></div>
       <div class="feature"><div class="n">3</div><h3>Decoy vault</h3><p>Set a second PIN that opens a separate vault holding only the photos you choose to put there. If someone makes you open the app, enter the decoy PIN instead.</p></div>
       <div class="feature"><div class="n">4</div><h3>Recovery word for a forgotten PIN</h3><p>You can add a recovery word. If you forget your PIN, the word on the Forgot PIN screen lets you choose a new one and your photos stay. A wrong word counts as a wrong PIN.</p></div>
       <div class="feature"><div class="n">5</div><h3>Fingerprint or Face ID</h3><p>Optional and off until you switch it on: fingerprint on Android, Face ID or Touch ID in the App Store version. If a new fingerprint or face is added to the device, Fotolok turns it off and asks for your PIN.</p></div>
@@ -273,14 +273,14 @@ details p{margin-top:10px;color:var(--muted)}
 
   <section class="part">
     <h2 class="sec">Where your data lives</h2>
-    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Your hidden photos and videos are encrypted and stored in the app&#x27;s private storage on your device. They are never uploaded. Your PIN and recovery word are stored only as salted hashes, and the app has no account. If the app crashes, it sends an automatic crash report, handled by Firebase Crashlytics, with technical error details and the device model. Each time it starts, the app also sends a random installation ID, a session event (device model, system and app version, connection type) and a check of the crash-report settings. None of this ever contains your photos, videos or PIN. Backup files are made only when you ask, and you choose where they go. Android&#x27;s automatic cloud backup is turned off for the app, and the App Store version keeps the vault out of iCloud and computer backups.</p></div>
+    <div class="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Your hidden photos and videos are encrypted and stored in the app&#x27;s private storage on your device. They are never uploaded. We never see your PIN or recovery word, and the app has no account. If the app crashes, it sends an automatic crash report, handled by Firebase Crashlytics, with technical error details and the device model. Each time it starts, the app also sends a random installation ID, a session event (device model, system and app version, connection type) and a check of the crash-report settings. None of this ever contains your photos, videos or PIN. Backup files are made only when you ask, and you choose where they go. Android&#x27;s automatic cloud backup is turned off for the app, and the App Store version keeps the vault out of iCloud and computer backups.</p></div>
   </section>
 
   <section class="part">
     <h2 class="sec">Questions</h2>
     <div class="faq">
       <details><summary>Is Fotolok real encryption or does it just hide photos?</summary><p>It is real encryption. Every photo and video is encrypted with AES-256-GCM before it is stored in the vault, and the app reads a file only after checking it has not been changed. Files are decrypted only when you open them, so copying them off the device gives only encrypted data.</p></details>
-      <details><summary>Where is the encryption key stored? Is it based on my PIN?</summary><p>The key is a random AES-256 key generated on your device. It is kept in the Android Keystore, or in the Keychain in the App Store version, and is never synced to another device. It is not made from your PIN. The PIN is what lets you into the app, and it is stored only as a salted hash, so Fotolok cannot show it to you.</p></details>
+      <details><summary>Can LogicGateGames open my photos or tell me my PIN?</summary><p>No. The encryption key stays on your device, and we never have it. We don&#x27;t know your PIN either, and Fotolok cannot show it to you.</p></details>
       <details><summary>What if I forget my PIN?</summary><p>If you added a recovery word, tap Forgot PIN on the lock screen, enter the word and choose a new PIN. Your photos stay. Without a recovery word, the PIN cannot be reset by you or by us, because we hold no copy of anything. You can keep trying, with waits after wrong tries.</p></details>
       <details><summary>What if I forget both my PIN and my recovery word?</summary><p>Then the vault stays closed. There is no account, no reset and no back door, and the developer cannot open it. Deleting the app (or, on Android, clearing its data) makes Fotolok usable again, but deletes the vault for good. Only an encrypted backup you made earlier, plus its passphrase, can bring the photos back.</p></details>
       <details><summary>What happens to my photos if I uninstall Fotolok?</summary><p>They are deleted together with the app, and we hold no copy. If you want to keep them, make an encrypted backup first and restore it after reinstalling. Photos you took back out of the vault stay in your photo library.</p></details>

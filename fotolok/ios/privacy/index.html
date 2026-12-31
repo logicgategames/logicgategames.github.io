@@ -25,16 +25,16 @@ footer { text-align: center; padding: 24px; font-size: 0.8rem; color: #aaa; }
 <body>
 <header><h1>Privacy Policy</h1><p>Fotolok: Photo Vault Lock for iPhone and iPad - LogicGateGames LLC</p></header>
 <main>
-<p style="font-size:0.85rem;color:#888;margin-bottom:24px">Last updated: December 17, 2026</p>
+<p style="font-size:0.85rem;color:#888;margin-bottom:24px">Last updated: December 31, 2026</p>
 <div class="highlight"><strong>In short:</strong> Fotolok keeps your vault on your iPhone or iPad. There is no account and no server of ours, and we never see, receive or store your photos or videos. The only data that leaves your device is technical diagnostics (crash reports and checks when the App starts), described in section 4; it never contains your photos, videos, PIN or anything from your vault.</div>
 <p>This Privacy Policy describes how LogicGateGames LLC handles information when you use Fotolok (the "App") on iPhone and iPad, a vault that encrypts the photos and videos you choose to hide. By using the App you agree to the practices described here.</p>
 <h2>1. Your Vault Never Leaves Your Device</h2>
 <p>Every photo and video you hide is encrypted and stored only on your iPhone or iPad. There is no account, no sign-in and no server of ours, so there is nowhere for your vault to be sent. The App uses the internet only for the App Store (the optional Fotolok purchase) and for the diagnostics of Firebase, built into it and described in section 4. Your photos and videos are part of none of them.</p>
 <h2>2. What Is Stored On Your Device</h2>
 <ul>
-<li><strong>Hidden photos and videos</strong> - encrypted with AES-256-GCM, together with their thumbnails. The encryption key is generated on your device and kept in the iOS Keychain as a this-device-only item: it is never synced to iCloud Keychain and never restored to another device.</li>
+<li><strong>Hidden photos and videos</strong> - encrypted with AES-256-GCM, together with their thumbnails. The encryption key is generated on your device and stays there. It is never sent to us, never synced to iCloud and never restored to another device.</li>
 <li><strong>Details of what you hide</strong> - each item's original file name, date and type, kept inside the encrypted vault index. For an item you have hidden, the App also remembers its identifier in Photos (inside the same encrypted index), so that unhiding does not add a second copy when the original is still there.</li>
-<li><strong>Your PIN</strong> - kept in the iOS Keychain only as a salted PBKDF2 hash, never as the PIN itself. We cannot recover it.</li>
+<li><strong>Your PIN</strong> - kept on your device only in a protected form, never as the PIN itself. We cannot recover it.</li>
 <li><strong>Your recovery word</strong> (optional) - kept the same way, never as the word itself. We cannot recover it.</li>
 <li><strong>A log of failed unlock attempts</strong> - the time and the number of digits tried. No photo is taken; the App does not use the camera.</li>
 <li><strong>App settings</strong> - such as the App's language and your choices for Face ID or Touch ID, the decoy vault, the calculator disguise, flip to lock and erase after 10 failed PINs, and whether you have the Fotolok purchase.</li>
