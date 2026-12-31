@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://logicgategames.app/sitemap.xml
 Sitemap: https://logicgategames.app/sitemap.txt
+Sitemap: https://logicgategames.app/sitemap-guides.xml
