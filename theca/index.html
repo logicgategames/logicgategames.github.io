@@ -157,10 +157,10 @@ details p{margin-top:10px;color:var(--muted)}
   "mainEntity": [
    {
     "@type": "Question",
-    "name": "Is the Theca Vault real encryption, and where is the key stored?",
+    "name": "Is the Theca Vault real encryption?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "It is real encryption. Each file is encrypted with AES-256-GCM, and file names are encrypted too. The key is a random AES-256 key made on your phone and kept in the Android Keystore, where it cannot be exported. It is not made from your PIN. The PIN only lets you into the Vault inside the app."
+     "text": "It is real encryption. Each file is encrypted with AES-256-GCM, and file names are encrypted too. The key never leaves your phone, and we never have it. The PIN only lets you into the Vault inside the app."
     }
    },
    {
@@ -176,7 +176,7 @@ details p{margin-top:10px;color:var(--muted)}
     "name": "What happens to my Vault files if I uninstall Theca?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "They are deleted. The encryption key lives in the Android Keystore and goes with the app, so the encrypted files cannot be read afterward. Make a Vault backup first and restore it after reinstalling. Files you moved out of the Vault, and anything in the Trash, stay on your phone."
+     "text": "They are deleted and cannot be read afterward. Make a Vault backup first and restore it after reinstalling. Files you moved out of the Vault, and anything in the Trash, stay on your phone."
     }
    },
    {
@@ -279,9 +279,9 @@ details p{margin-top:10px;color:var(--muted)}
   <section class="part">
     <h2 class="sec">Questions</h2>
     <div class="faq">
-      <details><summary>Is the Theca Vault real encryption, and where is the key stored?</summary><p>It is real encryption. Each file is encrypted with AES-256-GCM, and file names are encrypted too. The key is a random AES-256 key made on your phone and kept in the Android Keystore, where it cannot be exported. It is not made from your PIN. The PIN only lets you into the Vault inside the app.</p></details>
+      <details><summary>Is the Theca Vault real encryption?</summary><p>It is real encryption. Each file is encrypted with AES-256-GCM, and file names are encrypted too. The key never leaves your phone, and we never have it. The PIN only lets you into the Vault inside the app.</p></details>
       <details><summary>What if I forget my Vault PIN?</summary><p>There is no reset. Theca has no recovery word, no account and no copy of your key, so neither you nor the developer can open the Vault without the PIN. Clearing Theca&#x27;s data starts a new, empty Vault and deletes the old files for good. Only a Vault backup you made earlier, plus its passphrase, brings them back.</p></details>
-      <details><summary>What happens to my Vault files if I uninstall Theca?</summary><p>They are deleted. The encryption key lives in the Android Keystore and goes with the app, so the encrypted files cannot be read afterward. Make a Vault backup first and restore it after reinstalling. Files you moved out of the Vault, and anything in the Trash, stay on your phone.</p></details>
+      <details><summary>What happens to my Vault files if I uninstall Theca?</summary><p>They are deleted and cannot be read afterward. Make a Vault backup first and restore it after reinstalling. Files you moved out of the Vault, and anything in the Trash, stay on your phone.</p></details>
       <details><summary>What does the storage cleaner delete, and can I undo it?</summary><p>It only suggests: large files, installers, old downloads, empty folders, forgotten files and duplicates. Nothing goes until you choose, and removed files go to the Trash, where you can restore them. They still use space until the Trash is emptied. Uninstalling an app goes through Android&#x27;s own screen, and Theca cannot undo that.</p></details>
       <details><summary>Why does Theca need All files access?</summary><p>A file manager has to see files in every folder, not only photos. Theca uses the permission to list, open, copy, move, compress, clean and encrypt files on your phone, at your request. It explains this before Android&#x27;s screen opens, and you can withdraw it in Android settings. Android keeps other apps&#x27; private folders closed to every app.</p></details>
       <details><summary>Does Theca upload my files or use the cloud?</summary><p>No. There is no account and no cloud sync, and your files, names and Vault are never uploaded. The app uses the internet only for built-in Google services such as Google Play and Firebase (a random ID and basic device details at each start, and crash reports), which carry none of your files. A Vault backup goes only where you choose to save it.</p></details>
